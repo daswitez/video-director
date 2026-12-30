@@ -46,7 +46,8 @@ A small fix skips most of this. Make the change, check it, and stop.
 
 ## Working with other people's skills
 
-- **Use what's installed.** If a skill that fits is available, load it.
+- **Decide first.** `references/skill-map.md` says when our skills are enough and when a specialist is worth it.
+- **Use what's installed.** If a skill that fits is available, load it before building that part, and say which one you're using.
 - **If one is missing, offer it once.** Say what it adds, with its link and license. Installing runs other people's code, so the person decides. Most jobs can continue without it.
 - **Settle conflicts here.** The person's request comes first, then their brand, then the agreed plan, then the specialist's advice.
 

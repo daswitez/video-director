@@ -2,7 +2,7 @@
 
 A complete guide to editing video with an AI assistant, from an empty computer to a finished file. It's a set of 18 skills that work together. Use one, or start at the beginning.
 
-It coordinates the tools you have and shows you where to get the ones you don't. **Nothing from other people is included.** Every tool and skill is linked to its official source, with its license.
+It coordinates the tools you have and shows you where to get the ones you don't. Each skill also knows when someone else's skill would do the job better, and offers it. **Nothing from other people is included.** Every tool and skill is linked to its official source, with its license.
 
 ## Install
 

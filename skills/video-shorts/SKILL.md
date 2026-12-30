@@ -65,6 +65,20 @@ Write it as a small table with `video-plan`. A 30-second video usually needs 6 t
 
 Choose the engine as usual (`video-director` has the map). Two working examples to learn from are `vertical-builder.tsx` and `vertical-captions.tsx`, in `references/code/`. Then use `video-captions` and `video-sound`.
 
+## When to call a specialist
+
+The looks and examples here cover most Reels. For these, a specialist usually goes further. Load it before building if it's installed, or offer it once if it isn't:
+
+| The job | Skill | From |
+| --- | --- | --- |
+| Hooks, loops and pace in more depth | `short-form-video` | iart-ai/tiktok-video-skills |
+| Animated captions | `caption-animation` | iart-ai/tiktok-video-skills |
+| Deciding which lines get a visual | `motion-plan` | blixvip/skills |
+| Cutting raw footage | `video-use` | browser-use/video-use |
+| Graphics that need real craft | See `video-graphics`, which has its own list |  |
+
+`references/skill-map.md` has more of them, and explains how to decide and how to hand over the work.
+
 ## 6. Make versions to test
 
 Offer this once the first version works. Change **one thing** in each, or the results teach nothing:

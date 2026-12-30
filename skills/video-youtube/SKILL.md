@@ -80,6 +80,19 @@ After publishing, compare YouTube's retention graph with the plan:
 
 YouTube needs a video of at least 60 seconds with 100 views to mark these moments. One video is a clue. Three with the same shape are a pattern.
 
+## When to call a specialist
+
+Structure and pace are covered here. For these, a specialist usually goes further. Load it before building if it's installed, or offer it once if it isn't:
+
+| The job | Skill | From |
+| --- | --- | --- |
+| Cutting hours of raw footage | `video-use` | browser-use/video-use |
+| Deciding which lines get a visual | `motion-plan` | blixvip/skills |
+| Titles and hooks | `title-craft`, `hook-writing` | thecraighewitt/skills |
+| Montages cut to music | `beat-sync-editing` | iart-ai/motion-design-skills |
+
+`references/skill-map.md` has more of them, and explains how to decide and how to hand over the work.
+
 ## How solid this is
 
 - **Official:** [YouTube Help on retention](https://support.google.com/youtube/answer/9314415?hl=en), for points 2 and 9.

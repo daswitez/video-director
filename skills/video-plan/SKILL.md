@@ -60,6 +60,21 @@ Remove false starts, repeats and dead air. Keep breaths and pauses that carry me
 
 Decide them now. A vertical version needs its own framing, larger text, and space for the app's buttons at the top, bottom and right. Mark parts of a long video that make sense alone, with their own beginning and payoff.
 
+## When to call a specialist
+
+Most plans need only this skill. For these, a specialist usually goes further. Load it before building if it's installed, or offer it once if it isn't:
+
+| The job | Skill | From |
+| --- | --- | --- |
+| Choosing visuals line by line for a talking head | `motion-plan` | blixvip/skills |
+| One movement language for the whole video | `motion-art-direction` | iart-ai/motion-design-skills |
+| Framing, or adapting to several formats | `shot-composition` | iart-ai/motion-design-skills |
+| A product video from a website or app | `video-shotcraft` | Vincentwei1021/video-shotcraft |
+
+While planning, also mark the scenes that will need a specialist later, so nobody finds out halfway through. Add the skill's name in the **Why** column.
+
+`references/skill-map.md` has more of them, and explains how to decide and how to hand over the work.
+
 ## Hand it over
 
 Save it as `edit-plan.md` in the project. A finished example is in `references/edit-plans/talking-head.md`.

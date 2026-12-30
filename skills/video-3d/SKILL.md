@@ -44,3 +44,16 @@ In this order:
 Choose it for realistic glass, fabric or liquid, detailed models, or physics. Render it as a video or image sequence with transparency, and treat the result as footage. Keep the camera settings if anything has to be matched later.
 
 `references/code/product-turn.tsx` is a small working Remotion shot. `references/3d/README.md` has ideas and places to study.
+
+## When to call a specialist
+
+A simple object with a slow turn is fine with the example here. For these, a specialist usually goes further. Load it before building if it's installed, or offer it once if it isn't:
+
+| The job | Skill | From |
+| --- | --- | --- |
+| Light and materials look flat or fake | `threejs-lighting`, `threejs-materials` | CloudAI-X/threejs-skills |
+| Complex 3D movement | `threejs-animation` | CloudAI-X/threejs-skills |
+| Particles or simulations | `web-sims` | whaleyxbt/claude-motion |
+| A scene in Blender | `blender` | digitalsamba/agent-video-toolkit |
+
+`references/skill-map.md` has more of them, and explains how to decide and how to hand over the work.

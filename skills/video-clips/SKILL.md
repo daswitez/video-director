@@ -49,5 +49,8 @@ Offer these if the person wants more automation. Both are MIT licensed, and both
 
 - [louisedesadeleer/clipify](https://github.com/louisedesadeleer/clipify): finds moments, reframes to follow the speaker, adds captions
 - [AgriciDaniel/claude-shorts](https://github.com/AgriciDaniel/claude-shorts): scores segments and renders captions with Remotion
+- [browser-use/video-use](https://github.com/browser-use/video-use): cuts footage by conversation
+
+`references/skill-map.md` explains when to call one and when this skill is enough.
 
 Clipping someone else's content needs their permission. Instagram also limits recommendations for accounts that mostly post [content they didn't create](https://creators.instagram.com/original-content-guidelines/).

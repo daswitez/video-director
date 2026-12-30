@@ -36,6 +36,18 @@ Suggest a feeling, a speed and instruments, then point to the sources in `video-
 
 Match the weight of what happens. A small label gets a small sound. If removing an effect changes nothing, leave it out.
 
+## When to call a specialist
+
+Cleaning a voice, lowering music and setting loudness are covered here. For these, a specialist usually goes further. Load it before building if it's installed, or offer it once if it isn't:
+
+| The job | Skill | From |
+| --- | --- | --- |
+| Several effects, or a mix made in code | `sound-design` | whaleyxbt/claude-motion |
+| Cutting the picture to music | `beat-sync-editing` | iart-ai/motion-design-skills |
+| Converting or extracting audio | `ffmpeg` | digitalsamba/agent-video-toolkit |
+
+`references/skill-map.md` has more of them, and explains how to decide and how to hand over the work.
+
 ## Be honest about listening
 
 You can measure loudness, peaks, silence and clipping. You may not be able to hear whether it feels right. Say what you measured, then ask the person to listen on a phone and on headphones, and give them the two or three times to check.

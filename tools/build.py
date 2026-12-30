@@ -17,22 +17,23 @@ OTHERS = {"video-shotcraft", "video-use"}  # skills by other people that share o
 LIBRARY, SKILLS = ROOT / "library", ROOT / "skills"
 CODE = "references/code/"
 NEEDS = {
-    "video-3d": ["references/3d", CODE + "product-turn.tsx"],
-    "video-captions": [CODE + "vertical-captions.tsx"],
-    "video-clips": ["references/short-form", "references/creators/steven-bartlett.md", CODE + "vertical-builder.tsx"],
-    "video-cover": ["references/covers", CODE + "cover.tsx", "scripts/cover_check.py"],
+    "video-brand": ["references/skill-map.md"],
+    "video-3d": ["references/skill-map.md", "references/3d", CODE + "product-turn.tsx"],
+    "video-captions": ["references/skill-map.md", CODE + "vertical-captions.tsx"],
+    "video-clips": ["references/skill-map.md", "references/short-form", "references/creators/steven-bartlett.md", CODE + "vertical-builder.tsx"],
+    "video-cover": ["references/skill-map.md", "references/covers", CODE + "cover.tsx", "scripts/cover_check.py"],
     "video-diagnosis": ["references/skill-map.md", "references/tools.md", "scripts/check_setup.py"],
     "video-director": ["references/skill-map.md", "references/tools.md"],
-    "video-export": ["scripts/export_video.py"],
-    "video-graphics": ["references/graphics", "references/motion", CODE + "vertical-builder.tsx", CODE + "word-sync.tsx"],
-    "video-plan": ["references/edit-plans", "references/motion", CODE + "word-sync.tsx"],
-    "video-review": ["scripts/pacing.py"],
+    "video-export": ["references/skill-map.md", "scripts/export_video.py"],
+    "video-graphics": ["references/skill-map.md", "references/graphics", "references/motion", CODE + "vertical-builder.tsx", CODE + "word-sync.tsx"],
+    "video-plan": ["references/skill-map.md", "references/edit-plans", "references/motion", CODE + "word-sync.tsx"],
+    "video-review": ["references/skill-map.md", "scripts/pacing.py"],
     "video-script": ["references/openings"],
     "video-setup": ["references/tools.md", "references/full-workflow.md", "scripts/check_setup.py"],
-    "video-shorts": ["references/short-form", CODE + "vertical-builder.tsx", CODE + "vertical-captions.tsx", "scripts/safe_zone.py"],
-    "video-sound": ["references/sound"],
-    "video-study": ["references/creators", "scripts/pacing.py"],
-    "video-youtube": ["references/styles", "references/openings", "references/creators"],
+    "video-shorts": ["references/skill-map.md", "references/short-form", CODE + "vertical-builder.tsx", CODE + "vertical-captions.tsx", "scripts/safe_zone.py"],
+    "video-sound": ["references/skill-map.md", "references/sound"],
+    "video-study": ["references/skill-map.md", "references/creators", "scripts/pacing.py"],
+    "video-youtube": ["references/skill-map.md", "references/styles", "references/openings", "references/creators"],
 }
 
 

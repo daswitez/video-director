@@ -41,3 +41,16 @@ Separate what you saw from what you think. A popular video isn't proof that its 
 ```
 
 Save it in the person's project, in `references/`. Then offer to test it on ten seconds of their own footage.
+
+## When to call a specialist
+
+Notes and a recipe need only this skill. For these, a specialist usually goes further. Load it before building if it's installed, or offer it once if it isn't:
+
+| The job | Skill | From |
+| --- | --- | --- |
+| Rebuilding a reference frame by frame, to learn how it's made | `reverse-any-video` | heygen-com/hyperframes |
+| Making an episode in a known style | `style-sampling` | heygen-com/hyperframes |
+
+Both can copy closely. Use them to learn the structure, then change the look, words and footage.
+
+`references/skill-map.md` has more of them, and explains how to decide and how to hand over the work.

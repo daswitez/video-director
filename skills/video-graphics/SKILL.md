@@ -39,8 +39,28 @@ It needs a clean cutout. Try it on the hardest second first, usually fast hands 
 
 Remove the glow, the gradient and the particles. Use fewer elements, bigger differences in size, and more space. Replace icons with the real object, a real photo or nothing. If it's still generic, the idea is, so return to the sentence.
 
+## When to call a specialist
+
+Titles, lists, numbers and simple highlights are fine with this skill and its examples. For these, a specialist usually goes further. Load it before building if it's installed, or offer it once if it isn't:
+
+| The job | Skill | From |
+| --- | --- | --- |
+| Writing Remotion or HyperFrames code | `remotion-best-practices` or `hyperframes` | remotion-dev/skills, heygen-com/hyperframes |
+| Movement feels stiff or cheap | `animation-principles` | iart-ai/motion-design-skills |
+| Bounce or physical movement | `spring-animation` | notedit/happy-skills |
+| Type is the main thing on screen | `kinetic-typography` | iart-ai/kinetic-typography-skills |
+| A logo, or an animated background | `logo-animation`, `motion-background` | iart-ai/motion-design-skills |
+| A chart | `chart-animation` | iart-ai/data-animation-skills |
+| A diagram or explainer | `diagram-animation`, `explainer-video` | iart-ai/explainer-video-skills |
+| Shader transitions | `gl-transitions` | gl-transitions/gl-transitions |
+| A map | `remotion-maps` | remotion-dev/skills |
+| Shaders, glass or liquid | `shader-ui` | blixvip/skills |
+| The design itself looks generic | `frontend-design` | anthropics/skills |
+
+`references/skill-map.md` has more of them, and explains how to decide and how to hand over the work.
+
 ## Build
 
-Look for an existing block or specialist before making something from zero. `video-director` has the map of skills, and the [HyperFrames catalog](https://hyperframes.heygen.com/catalog) has previews. For another editor, export with transparency (ProRes 4444, or a PNG sequence).
+Look for an existing block or specialist before making something from zero. The table above has the specialists, and the [HyperFrames catalog](https://hyperframes.heygen.com/catalog) has previews. For another editor, export with transparency (ProRes 4444, or a PNG sequence).
 
 Make each graphic a reusable component that takes its text, times and brand values from outside. The next video then costs much less.

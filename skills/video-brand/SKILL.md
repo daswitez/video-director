@@ -29,3 +29,16 @@ If a brand folder, `DESIGN.md` or brand guide already exists, read it and offer 
 - **A short "never" list.** It prevents more mistakes than the rest of the file.
 
 Check text contrast over the brightest and darkest frames. If it fails on one, define a plate or shadow for it.
+
+## When to call a specialist
+
+A small brand file needs only this skill. For these, a specialist usually goes further. Load it before building if it's installed, or offer it once if it isn't:
+
+| The job | Skill | From |
+| --- | --- | --- |
+| Turning a website or brand guide into a design file | `design-md` | moesuito/claude-skill-design-md |
+| No look at all, and they want options | `theme-factory` | anthropics/skills |
+| Colors for movement, gradients and grading | `color-motion` | iart-ai/motion-design-skills |
+| Defining how the brand moves | `motion-art-direction` | iart-ai/motion-design-skills |
+
+`references/skill-map.md` has more of them, and explains how to decide and how to hand over the work.

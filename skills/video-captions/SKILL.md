@@ -44,6 +44,18 @@ Highlight only a word that changes the meaning, such as the number, the contrast
 
 `references/code/vertical-captions.tsx` groups words into phrases and highlights chosen ones.
 
+## When to call a specialist
+
+Subtitle files and plain phrases don't need one. For these, a specialist usually goes further. Load it before building if it's installed, or offer it once if it isn't:
+
+| The job | Skill | From |
+| --- | --- | --- |
+| Captions in a Remotion project | `remotion-captions` | remotion-dev/skills |
+| Karaoke, or the active word highlighted | `caption-animation` | iart-ai/tiktok-video-skills |
+| Words as large animated type | `kinetic-typography` | iart-ai/kinetic-typography-skills |
+
+`references/skill-map.md` has more of them, and explains how to decide and how to hand over the work.
+
 ## Check
 
 Read all the captions once without sound. Then compare the start, middle and end against the voice. If timing drifts, the frame rate or a cut is the usual cause, so fix that instead of moving captions one by one.

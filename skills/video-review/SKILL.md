@@ -61,6 +61,18 @@ Rendering without errors doesn't mean the video works. Look at real frames.
 
 Fix what was asked and check that part again. Say what you checked and what still needs a person's ear or eye. Listening is one of those, unless you really measured it.
 
+## When to call a specialist
+
+One careful look needs nothing else. For these, a specialist usually goes further. Load it before building if it's installed, or offer it once if it isn't:
+
+| The job | Skill | From |
+| --- | --- | --- |
+| Several rounds of critique and correction | `review-loop` | whaleyxbt/claude-motion |
+| The movement is the problem | `animation-principles` | iart-ai/motion-design-skills |
+| The design looks generic | `frontend-design` | anthropics/skills |
+
+`references/skill-map.md` has more of them, and explains how to decide and how to hand over the work.
+
 ## Report it simply
 
 Start with the verdict: ready, or not yet. Then list at most five changes, the most important first, each with a time and a fix. A long list hides the change that matters.

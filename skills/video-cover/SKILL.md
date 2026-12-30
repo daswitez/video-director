@@ -42,6 +42,18 @@ In the feed, a Reel usually just starts playing. Its first second matters more t
 
 Use the person's brand for type and color. Repeating a layout with a new color or object saves time and makes a channel recognizable. Several creators in the reference do it.
 
+## When to call a specialist
+
+Choosing the idea and checking it at phone size are covered here. For these, a specialist usually goes further. Load it before building if it's installed, or offer it once if it isn't:
+
+| The job | Skill | From |
+| --- | --- | --- |
+| Making and changing the finished image | `thumbnail` | blixvip/skills |
+| Title and thumbnail strategy | `title-craft`, `thumbnail-design` | thecraighewitt/skills |
+| Finding a stronger visual direction | `canvas-design`, `frontend-design` | anthropics/skills |
+
+`references/skill-map.md` has more of them, and explains how to decide and how to hand over the work.
+
 ## Sizes
 
 - **YouTube:** [3840 x 2160 is recommended](https://support.google.com/youtube/answer/72431), at least 640 wide, 16:9. Shorts use 9:16, recommended 2160 x 3840. The account must be verified.

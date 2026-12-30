@@ -30,6 +30,18 @@ It levels the sound, writes a new file beside the original, then checks size, le
 
 Keep a high quality master as well. Every platform compresses again, so sending an already compressed file makes it worse.
 
+## When to call a specialist
+
+Normal files for each platform are covered here. For these, a specialist usually goes further. Load it before building if it's installed, or offer it once if it isn't:
+
+| The job | Skill | From |
+| --- | --- | --- |
+| Rendering from Remotion | `remotion-render` | remotion-dev/skills |
+| Rendering from HyperFrames | `hyperframes-cli` | heygen-com/hyperframes |
+| Unusual formats or conversions | `ffmpeg` | digitalsamba/agent-video-toolkit |
+
+`references/skill-map.md` has more of them, and explains how to decide and how to hand over the work.
+
 ## Before handing over
 
 - Watch the first and last two seconds. Black frames and cut-off words hide there.
