@@ -1,0 +1,49 @@
+---
+name: video-captions
+description: Adds captions and subtitles that are accurate, readable and in the right style, with word timing. Use when someone wants subtitles, animated or word-by-word captions, an SRT file, translated subtitles, or says captions are out of sync, too big or hard to read.
+license: MIT
+---
+
+# Captions
+
+## Choose the kind
+
+| Kind | Best for |
+| --- | --- |
+| **Subtitle file** (`.srt`) | YouTube and long video. People can turn it off, search it and translate it |
+| **Phrases on screen** | Most short video. Two to four words at a time |
+| **One word at a time** | Fast, energetic clips. Tiring after about 30 seconds |
+| **Key words only** | Designed videos, where the screen already has a lot |
+| **None** | Montages, or shots where the face should have all the attention |
+
+Large animated captions aren't a rule. In the short videos we studied, one creator uses tiny white words, another uses heavy capitals, and a third keeps captions in a small white pill.
+
+## Get the words right
+
+1. Transcribe with word timing. `video-setup` covers the tools.
+2. Correct names, brands, numbers and slang by hand. A wrong name is the mistake people notice most.
+3. Keep the words in one file and generate everything from it.
+4. Match what was said. Removing "um" is fine. Changing the meaning isn't.
+
+## Break lines by meaning
+
+"The first task / does the work" reads well. "The first / task does the" doesn't. Keep names, numbers with their units, and short phrases together.
+
+## Make them readable
+
+- One or two lines, in the same place throughout.
+- In vertical video, near the chest or middle. The bottom third belongs to the app.
+- At 1080 x 1920, about 60 to 90 px for phrases. Smaller can work with a quiet picture.
+- Check contrast on the brightest frame. Use a soft shadow, a plate or a darker picture.
+- Appear on the word, or up to two frames early. Late feels broken.
+- Never over the mouth, and never over another text.
+
+## Emphasis
+
+Highlight only a word that changes the meaning, such as the number, the contrast or the answer. With two speakers, a color for each is clearer than names. Leave laughter and silence without captions. Explain an unusual term in small text under it.
+
+`references/code/vertical-captions.tsx` groups words into phrases and highlights chosen ones.
+
+## Check
+
+Read all the captions once without sound. Then compare the start, middle and end against the voice. If timing drifts, the frame rate or a cut is the usual cause, so fix that instead of moving captions one by one.
