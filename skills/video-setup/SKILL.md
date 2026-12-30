@@ -10,7 +10,7 @@ license: MIT
 
 Take the person from an empty computer to a first rendered video, one tool at a time. Many people here have never opened a terminal, so do the work for them and explain each step in one plain sentence.
 
-Links, licenses and alternatives are in `tools.md`, in this folder.
+Links, licenses and alternatives are in `references/tools.md`.
 
 ## 1. Look before installing
 
@@ -32,7 +32,7 @@ Ask what they want to make, unless they said it already. Then show a short list 
 | **3D as well** | Add `@remotion/three`. Add Blender only for realistic scenes |
 | **Only cutting and captions** | FFmpeg and transcription |
 | **Finishing in Premiere, Resolve or CapCut** | The first row, and keep their editor for the final cut |
-| **Everything** | The first two rows, then extras in `tools.md` as a job needs them |
+| **Everything** | The first two rows, then extras in `references/tools.md` as a job needs them |
 
 "Everything" still means what they'll use. Twenty overlapping skills make worse decisions than three good ones.
 
@@ -53,7 +53,7 @@ For each item: say what it is, install it, check it, record it, then continue. N
 | 6 | 3D | `npx remotion add @remotion/three` | same | A still of a simple shape |
 | 7 | Blender | `winget install -e --id BlenderFoundation.Blender` | `brew install --cask blender` | It opens |
 
-On Linux, use the system's package manager, and Node's official instructions if its version is too old. On a Mac without Homebrew, use the installers linked in `tools.md`.
+On Linux, use the system's package manager, and Node's official instructions if its version is too old. On a Mac without Homebrew, use the installers linked in `references/tools.md`.
 
 **Transcription.** With Remotion, add `@remotion/install-whisper-cpp` through `npx remotion add` and follow [its page](https://www.remotion.dev/docs/install-whisper-cpp/). With Python, make a virtual environment and run `pip install faster-whisper`. The model downloads on first use, so say its size first.
 

@@ -2,7 +2,7 @@
 
 Everything here is downloaded from its own source. Nothing is bundled with these skills. Install only what the job needs.
 
-`scripts/check_setup.py` shows what's already on the computer. Links and licenses were checked on December 30, 2026. Installation steps change, so follow the official page when it differs from this one.
+The setup check shows what's already on the computer. Links and licenses were checked on December 30, 2026. Installation steps change, so follow the official page when it differs from this one.
 
 ## Start here
 
@@ -12,9 +12,9 @@ Most videos need only these.
 | --- | --- | --- | --- |
 | **Node.js** | Runs Remotion and HyperFrames | [nodejs.org](https://nodejs.org) | MIT |
 | **FFmpeg** | Cutting, converting, audio, inspecting frames | [ffmpeg.org/download](https://ffmpeg.org/download.html) | LGPL or GPL, depending on the build |
-| **Python 3** | Runs this skill's two scripts | [python.org](https://www.python.org/downloads/) | PSF |
+| **Python 3** | Runs the small scripts in these skills | [python.org](https://www.python.org/downloads/) | PSF |
 | **Remotion** | Video made with React | [remotion.dev](https://www.remotion.dev/docs/) | Free for individuals and teams of up to 3. [Larger companies pay](https://www.remotion.dev/docs/license/faq) |
-| **HyperFrames** | Video made with HTML and GSAP | [github.com/heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0. Needs Node 22.19 or newer. Some style templates are paid |
+| **HyperFrames** | Video made with HTML and GSAP | [github.com/heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0. Needs Node 22.19 or newer, and the skills installer needs 22.20. Some style templates are paid |
 
 Starting a project:
 
@@ -54,7 +54,7 @@ A larger model is more accurate and slower. Always correct names and unusual wor
 | **@remotion/three** | Three.js inside Remotion | [remotion.dev/docs/three](https://www.remotion.dev/docs/three) | Remotion's license |
 | **React Three Fiber** and **drei** | Easier 3D scenes in React | [fiber](https://github.com/pmndrs/react-three-fiber), [drei](https://github.com/pmndrs/drei) | MIT |
 | **Blender** | Modeling, heavy scenes, realistic light | [blender.org](https://www.blender.org/download/) | GPL. Your renders are yours |
-| **Blender MCP** | Lets Claude control Blender | [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) | GPL-3.0. It can run any code in Blender, so save first |
+| **Blender MCP** | Lets the assistant control Blender | [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) | GPL-3.0. It can run any code in Blender, so save first |
 
 In a Remotion project: `npx remotion add @remotion/three`
 
@@ -77,7 +77,7 @@ npx skills add OWNER/REPO --list                # see what's inside, installs no
 npx skills add OWNER/REPO --skill SKILL-NAME    # install one skill
 ```
 
-Read a skill before installing it. The command also has `--no-telemetry` for people who prefer not to send usage data. `skills/start/skill-map.md` says which skill fits which job.
+Read a skill before installing it. The command also has `--no-telemetry` for people who prefer not to send usage data. The `video-diagnosis` skill can choose one for a job.
 
 | Repository | What it adds | License |
 | --- | --- | --- |

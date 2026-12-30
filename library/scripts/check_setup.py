@@ -92,7 +92,7 @@ def main():
     print(f"\nSKILLS ({len(names)})")
     print("  " + (", ".join(names) if names else "none found"))
     print("\nA 'no' isn't a problem unless the job needs it. Apps installed outside PATH may not show.")
-    print("Links are in tools.md, in the video-setup skill.")
+    print("Links are in references/tools.md, in the video-setup skill.")
 
 
 if __name__ == "__main__":

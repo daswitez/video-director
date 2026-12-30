@@ -1,6 +1,6 @@
 # Video Director
 
-A complete guide to editing video with an AI assistant, from an empty computer to a finished file. It's a set of 17 skills that work together. Use one, or start at the beginning.
+A complete guide to editing video with an AI assistant, from an empty computer to a finished file. It's a set of 18 skills that work together. Use one, or start at the beginning.
 
 It coordinates the tools you have and shows you where to get the ones you don't. **Nothing from other people is included.** Every tool and skill is linked to its official source, with its license.
 
@@ -9,7 +9,7 @@ It coordinates the tools you have and shows you where to get the ones you don't.
 You need [Node.js](https://nodejs.org) 22.20 or newer.
 
 ```bash
-npx skills add OWNER/video-director
+npx skills add daswitez/video-director
 ```
 
 The installer asks which skills you want and which assistants you use. It works with Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode, Windsurf and [many more](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
@@ -17,20 +17,21 @@ The installer asks which skills you want and which assistants you use. It works 
 | You want | Add to the command |
 | --- | --- |
 | To have it in every project | `-g` |
-| All 17 skills | `--skill '*'` |
+| All 18 skills | `--skill '*'` |
 | Only one | `--skill video-shorts` |
 | To choose the assistant | `-a claude-code -a codex` |
 | To look before installing | `--list` |
 
 If the assistant doesn't find the skills, for example on Windows, install again with `--copy`. To update later, use `npx skills update`.
 
-Then open your assistant and type `/video-setup`. If yours doesn't use slash commands, write "use the video-setup skill".
+Then open your assistant and type `/video-setup`, or `/video-diagnosis` if you aren't sure what you need. If yours doesn't use slash commands, write "use the video-setup skill".
 
 ## The skills
 
 | Type this | It helps you |
 | --- | --- |
 | `/video-director` | Decide what to do next, and run a whole video |
+| `/video-diagnosis` | Find what your video needs, and which skill fits |
 | `/video-setup` | Install everything, one tool at a time |
 | `/video-brand` | Define a look that's yours |
 | `/video-study` | Break down a video you like |
@@ -63,6 +64,7 @@ You don't need to remember them. Describe what you want, and the assistant can c
 - "Give me three different openings for this script and say which one you'd post."
 - "Find the five best clips in this podcast."
 - "Give me three thumbnail ideas for this video and check them at phone size."
+- "My videos look amateur and I don't know why."
 - "This feels slow. Tell me where, and why."
 
 ## The reference library

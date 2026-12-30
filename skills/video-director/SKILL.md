@@ -16,6 +16,7 @@ Look at the project first: footage, transcript, `edit-plan.md`, a brand folder, 
 
 | They have or want | Go to |
 | --- | --- |
+| A vague problem, or no idea which skill fits | `/video-diagnosis` |
 | Nothing installed, or something is broken | `/video-setup` |
 | No defined look | `/video-brand` |
 | A video they admire | `/video-study` |
@@ -38,7 +39,7 @@ Look at the project first: footage, transcript, `edit-plan.md`, a brand folder, 
 1. **Brief.** Purpose, viewer, platform, length, material. Work out what you can from the files, and ask only what would change the edit, in one message.
 2. **Plan.** Use `video-plan`, with `video-shorts` or `video-youtube` for the format.
 3. **Show it early.** Stills of the key moments, or one finished scene. Get a reaction before building the rest.
-4. **Build.** Choose an engine and specialists with `skill-map.md`, in this folder.
+4. **Build.** Choose an engine and specialists with `references/skill-map.md`.
 5. **Review, then export.**
 
 A small fix skips most of this. Make the change, check it, and stop.

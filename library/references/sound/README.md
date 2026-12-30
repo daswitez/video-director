@@ -35,4 +35,4 @@ People forgive a weak image sooner than sound that's hard to understand. Fix the
 - A trending song in a video for a business. Being available inside an app doesn't always allow commercial use
 - Saying the mix is good without listening. Measuring loudness isn't listening
 
-Sources for music and effects are in `tools.md`, in the `video-setup` skill.
+Sources for music and effects are in the `video-setup` skill.

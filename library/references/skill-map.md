@@ -1,6 +1,6 @@
 # Skill map: who does what
 
-Use this to choose the engine first, then the fewest specialists that cover the job. One or two is usually enough. Links and licenses are in `tools.md`, in the `video-setup` skill.
+Use this to choose the engine first, then the fewest specialists that cover the job. One or two is usually enough. Links and licenses are in `references/tools.md`.
 
 ## Choose the engine
 
