@@ -1,0 +1,42 @@
+{
+  "name": "my-videos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio",
+    "check": "tsc --noEmit && eslint src",
+    "words": "node tools/transcribe.mjs",
+    "frames": "node tools/frames.mjs",
+    "export": "npm run check && remotion render --codec=h264 --crf=10 --x264-preset=slow --image-format=png --audio-bitrate=320k --pixel-format=yuv420p --color-space=bt709",
+    "master": "npm run check && remotion render --codec=prores --prores-profile=hq --image-format=png --color-space=bt709",
+    "transparent": "npm run check && remotion render --codec=prores --prores-profile=4444 --image-format=png --pixel-format=yuva444p10le"
+  },
+  "dependencies": {
+    "@gl-transitions/remotion": "2.0.0",
+    "@remotion/cli": "4.0.553",
+    "@remotion/google-fonts": "4.0.553",
+    "@remotion/install-whisper-cpp": "4.0.553",
+    "@remotion/layout-utils": "4.0.553",
+    "@remotion/lottie": "4.0.553",
+    "@remotion/media-utils": "4.0.553",
+    "@remotion/motion-blur": "4.0.553",
+    "@remotion/noise": "4.0.553",
+    "@remotion/paths": "4.0.553",
+    "@remotion/shapes": "4.0.553",
+    "@remotion/transitions": "4.0.553",
+    "gl-transitions": "3.9.0",
+    "lottie-web": "5.13.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.553"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.553",
+    "@types/react": "19.3.4",
+    "@types/web": "0.0.166",
+    "eslint": "9.39.5",
+    "prettier": "3.10.3",
+    "typescript": "5.9.3"
+  }
+}

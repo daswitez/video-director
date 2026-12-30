@@ -14,7 +14,8 @@ Rendering without errors doesn't mean the video works. Look at real frames.
 
 1. Run `python SKILL_FOLDER/scripts/pacing.py VIDEO` to get a sheet of frames and an estimate of the pacing. It writes to a new folder beside the video.
 2. Open the sheet and look at it at phone size.
-3. Take separate frames just before, during and after each key moment.
+3. In the starter project from `video-setup`, `npm run frames` takes the frames where each phrase starts and lands, with their numbers on them.
+4. Take separate frames just before, during and after each key moment.
 
 ## Check
 

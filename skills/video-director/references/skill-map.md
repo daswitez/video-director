@@ -27,6 +27,12 @@ Give one recommendation with the reason, instead of a list of options.
 | Titles, hooks and thumbnails for YouTube | `title-craft`, `hook-writing`, `thumbnail-design` | thecraighewitt/skills |
 | Planning visuals over a talking head | `motion-plan` | blixvip/skills |
 | Natural-feeling movement | `animation-principles` | iart-ai/motion-design-skills |
+| Springs and physical movement | `spring-animation` | notedit/happy-skills |
+| Logos and backgrounds | `logo-animation`, `motion-background` | iart-ai/motion-design-skills |
+| Logo and brand promos in Remotion | `remotion-motion-graphics` | Boriwatopal/agent-skill-remotion-motion-graphics |
+| A hand-made look | `motion-video` | mos-ski/motion-video-skill |
+| Avoiding a generic design | `frontend-design`, `theme-factory` | anthropics/skills |
+| Writing the look down | `design-md` | moesuito/claude-skill-design-md |
 | Art direction, color, framing | `motion-art-direction`, `color-motion`, `shot-composition` | iart-ai/motion-design-skills |
 | Animated type | `kinetic-typography` | iart-ai/kinetic-typography-skills |
 | Vertical video and captions | `short-form-video`, `caption-animation` | iart-ai/tiktok-video-skills |
@@ -37,7 +43,7 @@ Give one recommendation with the reason, instead of a list of options.
 | Sound effects | `sound-design` | whaleyxbt/claude-motion |
 | 3D | `threejs-lighting`, `threejs-materials`, `threejs-animation` | CloudAI-X/threejs-skills |
 | Blender or FFmpeg | `blender`, `ffmpeg` | digitalsamba/agent-video-toolkit |
-| After Effects | `ae-extendscript` | blixvip/skills |
+| After Effects | `ae-extendscript`, or `after-effects` | blixvip/skills, or iart-ai/motion-design-skills |
 | Rebuilding the structure of a reference | `reverse-any-video` | heygen-com/hyperframes |
 | Critique | `review-loop` | whaleyxbt/claude-motion |
 
@@ -47,6 +53,7 @@ The skills in this set all start with `video-`, such as `video-shorts`, so they 
 
 ## Common combinations
 
+- **Everything, as code:** the full workflow in `video-setup`, with a starter project.
 - **YouTube talking head:** Whisper, one engine, its official skill. Add `motion-plan` if the plan feels thin.
 - **Reels from a long video:** Whisper, FFmpeg, `short-form-video`, `caption-animation`.
 - **Explainer without footage:** one engine, `explainer-video`, `animation-principles`.

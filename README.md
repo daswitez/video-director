@@ -32,7 +32,7 @@ Then open your assistant and type `/video-setup`, or `/video-diagnosis` if you a
 | --- | --- |
 | `/video-director` | Decide what to do next, and run a whole video |
 | `/video-diagnosis` | Find what your video needs, and which skill fits |
-| `/video-setup` | Install everything, one tool at a time |
+| `/video-setup` | Install everything, one tool at a time, or create the full starter project |
 | `/video-brand` | Define a look that's yours |
 | `/video-study` | Break down a video you like |
 | `/video-script` | Fix the opening and structure |
@@ -67,9 +67,13 @@ You don't need to remember them. Describe what you want, and the assistant can c
 - "My videos look amateur and I don't know why."
 - "This feels slow. Tell me where, and why."
 
+## The starter project
+
+`/video-setup full workflow` creates a Remotion project that's ready to edit in. It finds the frame of every spoken word, keeps captions, graphics and sound on it, and takes numbered frames for review. It also has tools to put text behind a person and to hide a face. The code is ours and MIT, and everything it depends on is downloaded from its source.
+
 ## The reference library
 
-`library/references/` has notes on ten creators, sixteen looks for short video, nine styles, openings, graphics, sound, 3D, twelve cover patterns, a finished edit plan and six code examples. They're links and written notes, with no copied footage. The notes say what we saw and what's only our opinion.
+`library/references/` has notes on ten creators, sixteen looks for short video, nine styles, openings, graphics, motion timing, sound, 3D, twelve cover patterns, a finished edit plan and six code examples. They're links and written notes, with no copied footage. The notes say what we saw and what's only our opinion.
 
 ## Good to know
 

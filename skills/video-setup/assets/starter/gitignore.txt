@@ -1,0 +1,12 @@
+node_modules
+dist
+out
+.env
+.whisper
+.models
+.venv
+.DS_Store
+
+# Footage is heavy and often private, so it stays out of Git
+public/source/*
+!public/source/README.md

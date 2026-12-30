@@ -50,6 +50,7 @@ One row per idea, not per sentence.
 - Give people time to read. Read the text aloud at a normal pace, and keep it still for at least that long.
 - Vary the length of shots. Equal lengths feel mechanical.
 - Exits are usually faster than entrances.
+- `references/motion/README.md` has starting values, and ideas that show something instead of repeating the words.
 
 ## Cutting speech
 

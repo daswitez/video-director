@@ -9,6 +9,7 @@ Examples to study and point at when words aren't enough. "Like the opening in nu
 | `styles/` | Directions, with settings to start from | Choosing how the video should feel |
 | `openings/` | Ways to start a video | Planning the first 30 seconds |
 | `graphics/` | On-screen visuals and the idea each one suits | Deciding what to show |
+| `motion/` | Timing in numbers, rhythm, and how effects are built | Animating anything |
 | `sound/` | Music, effects and silence | Planning or fixing sound |
 | `3d/` | 3D shots and where to study them | The idea needs depth |
 | `covers/` | Twelve patterns for thumbnails and Reel covers, with links | Designing a cover |

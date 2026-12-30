@@ -20,7 +20,7 @@ Large animated captions aren't a rule. In the short videos we studied, one creat
 
 ## Get the words right
 
-1. Transcribe with word timing. `video-setup` covers the tools.
+1. Transcribe with word timing. `video-setup` covers the tools, and its starter project does it with `npm run words`.
 2. Correct names, brands, numbers and slang by hand. A wrong name is the mistake people notice most.
 3. Keep the words in one file and generate everything from it.
 4. Match what was said. Removing "um" is fine. Changing the meaning isn't.

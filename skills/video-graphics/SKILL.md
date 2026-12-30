@@ -19,7 +19,7 @@ Sketch the finished frame in words first: what's biggest, what's second, and wha
 - **Fast out of the start, soft into the end** for things that enter. Leave faster than you came in.
 - **Things come from somewhere.** A label grows from what it names, and a card comes from the last card.
 - **Carry objects between scenes** where you can. It connects ideas better than a transition.
-- Suggested times: 0.2 to 0.4 s for small things, 0.5 to 0.8 s for large ones.
+- Suggested times: 0.2 to 0.4 s for small things, 0.5 to 0.8 s for large ones. `references/motion/README.md` has more numbers, and how the difficult effects are built.
 
 ## Dim, then light
 
@@ -33,7 +33,7 @@ One of the most useful patterns in short video: show the whole thing in dim gray
 
 ## Text behind a person
 
-It needs a clean cutout. Try it on the hardest second first, usually fast hands or loose hair. Use it once or twice, where the line deserves it.
+It needs a clean cutout. Try it on the hardest second first, usually fast hands or loose hair. Use it once or twice, where the line deserves it. The starter project in `video-setup` has a tool for the cutout, `tools/person.py`.
 
 ## When it looks generic
 

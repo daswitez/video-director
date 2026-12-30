@@ -1,6 +1,6 @@
 ---
 name: video-setup
-description: Installs everything needed to edit video, one tool at a time, checking each before moving on. Use when someone is starting out, asks what to download, wants Remotion, HyperFrames, FFmpeg, Whisper, Blender or a video skill installed, moves to a new computer, or gets an error because a tool is missing.
+description: Installs everything needed to edit video, one tool at a time, checking each before moving on, and can create a complete Remotion starter project with word timing, frame review and reusable pieces. Use when someone is starting out, asks what to download, wants Remotion, HyperFrames, FFmpeg, Whisper, Blender or a video skill installed, moves to a new computer, or gets an error because a tool is missing.
 license: MIT
 ---
 
@@ -32,9 +32,9 @@ Ask what they want to make, unless they said it already. Then show a short list 
 | **3D as well** | Add `@remotion/three`. Add Blender only for realistic scenes |
 | **Only cutting and captions** | FFmpeg and transcription |
 | **Finishing in Premiere, Resolve or CapCut** | The first row, and keep their editor for the final cut |
-| **Everything** | The first two rows, then extras in `references/tools.md` as a job needs them |
+| **The full workflow** | A starter project with word timing, frame review, cutouts and the specialist skills. Follow `references/full-workflow.md` |
 
-"Everything" still means what they'll use. Twenty overlapping skills make worse decisions than three good ones.
+Suggest the full workflow to people who will make videos often and want graphics that follow the voice. For one video, the first row is enough. Twenty overlapping skills make worse decisions than three good ones, so add them as jobs need them.
 
 For the engine, suggest Remotion for most people. Suggest HyperFrames if they know HTML and not React, or if Remotion's license doesn't fit their company.
 
@@ -47,6 +47,7 @@ For each item: say what it is, install it, check it, record it, then continue. N
 | 1 | Node.js | `winget install -e --id OpenJS.NodeJS.LTS` | `brew install node` | `node --version`, 22.20 or newer |
 | 2 | FFmpeg | `winget install -e --id Gyan.FFmpeg` | `brew install ffmpeg` | `ffmpeg -version` |
 | 3 | Engine: Remotion | `npx create-video@latest --skills` | same | `npx remotion versions` in the project |
+| 3 | Or the starter project | Copy `SKILL_FOLDER/assets/starter` to a new folder, then `npm install` | same | `npm run check` |
 | 3 | Engine: HyperFrames | `npx hyperframes init my-video` | same | `npx hyperframes preview` |
 | 4 | Engine's skill | `npx remotion skills add`, or `npx hyperframes skills update` | same | It appears in the setup check |
 | 5 | Transcription | See below | same | A 10-second clip becomes text with times |
@@ -55,7 +56,7 @@ For each item: say what it is, install it, check it, record it, then continue. N
 
 On Linux, use the system's package manager, and Node's official instructions if its version is too old. On a Mac without Homebrew, use the installers linked in `references/tools.md`.
 
-**Transcription.** With Remotion, add `@remotion/install-whisper-cpp` through `npx remotion add` and follow [its page](https://www.remotion.dev/docs/install-whisper-cpp/). With Python, make a virtual environment and run `pip install faster-whisper`. The model downloads on first use, so say its size first.
+**Transcription.** The starter project has it ready, as `npm run words`. In another Remotion project, add `@remotion/install-whisper-cpp` through `npx remotion add` and follow [its page](https://www.remotion.dev/docs/install-whisper-cpp/). With Python, make a virtual environment and run `pip install faster-whisper`. The model downloads on first use, so say its size first.
 
 **Specialist skills** come last, and one at a time:
 

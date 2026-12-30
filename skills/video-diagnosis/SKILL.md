@@ -48,6 +48,7 @@ Check in this order, because a problem higher up can't be fixed lower down: **id
 | "I have hours of footage" | Choosing, not effects | Is there a transcript? | `video-clips`, or `video-youtube` |
 | "The captions are wrong" | Transcription or timing | Read ten seconds against the voice | `video-captions` |
 | "It looks bad after upload" | Export settings, or a file compressed twice | Check size and quality of the file they uploaded | `video-export` |
+| "I want to do this every week" | Repeating the same work by hand | How many steps repeat? | `video-setup`, full workflow |
 | "Something doesn't work" | A missing or old tool | The setup check | `video-setup` |
 
 The causes here are common ones, not certainties. When two fit, name both and say how to tell them apart.

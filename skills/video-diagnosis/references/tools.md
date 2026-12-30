@@ -24,6 +24,10 @@ npx remotion skills add              # add the skills to an existing Remotion pr
 npx skills add heygen-com/hyperframes   # HyperFrames skills; choose "Core Skills"
 ```
 
+The `video-setup` skill also has a **starter project** for Remotion, with word timing, frame review and reusable pieces ready to use. `references/full-workflow.md` there explains it.
+
+Packages in the starter, all installed from npm: `@remotion/transitions`, `motion-blur`, `noise`, `paths`, `shapes`, `lottie`, `google-fonts`, `layout-utils`, `media-utils` and `install-whisper-cpp` (Remotion's license), and [`@gl-transitions/remotion`](https://www.npmjs.com/package/@gl-transitions/remotion) (MIT).
+
 ## Transcription
 
 Word timing is what lets graphics land on the right word. All of these run on the user's own computer.
@@ -34,7 +38,7 @@ Word timing is what lets graphics land on the right word. All of these run on th
 | **faster-whisper** | Python is available and speed matters | [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | MIT |
 | **WhisperX** | Word timing has to be tighter, or there are several speakers | [m-bain/whisperX](https://github.com/m-bain/whisperX) | BSD-2-Clause |
 
-A larger model is more accurate and slower. Always correct names and unusual words by hand.
+With whisper.cpp, `large-v3-turbo` (1.6 GB) is a good balance on a recent computer, and `small` (0.5 GB) suits an older one. A larger model is more accurate and slower. Always correct names and unusual words by hand.
 
 ## Cutting a person out of the background
 
@@ -66,6 +70,8 @@ In a Remotion project: `npx remotion add @remotion/three`
 | **PySceneDetect** | Finding cuts accurately in existing video | [Breakthrough/PySceneDetect](https://github.com/Breakthrough/PySceneDetect) | BSD-3-Clause |
 | **librosa** | Finding beats in music | [librosa/librosa](https://github.com/librosa/librosa) | ISC |
 | **Lottie** | Playing After Effects animations | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | MIT |
+| **GSAP** | Animation in HyperFrames | [gsap.com](https://gsap.com) | [Free standard license](https://gsap.com/standard-license), not open source |
+| **OpenCV** | Reading and changing frames with Python | [opencv/opencv-python](https://github.com/opencv/opencv-python) | MIT, and Apache-2.0 for OpenCV |
 | **Manim** | Math and technical animation | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | MIT |
 
 ## Specialist skills
@@ -83,12 +89,17 @@ Read a skill before installing it. The command also has `--no-telemetry` for peo
 | --- | --- | --- |
 | [remotion-dev/skills](https://github.com/remotion-dev/skills) | Official Remotion rules | Remotion's license |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | HyperFrames, ready-made blocks, media | Apache-2.0 |
-| [iart-ai/motion-design-skills](https://github.com/iart-ai/motion-design-skills) | Animation principles, color, composition, beat sync, logos | MIT |
+| [iart-ai/motion-design-skills](https://github.com/iart-ai/motion-design-skills) | Animation principles, color, composition, beat sync, logos, backgrounds, After Effects | MIT |
 | [iart-ai/kinetic-typography-skills](https://github.com/iart-ai/kinetic-typography-skills) | Animated type | MIT |
 | [iart-ai/tiktok-video-skills](https://github.com/iart-ai/tiktok-video-skills) | Captions and vertical video | MIT |
 | [iart-ai/explainer-video-skills](https://github.com/iart-ai/explainer-video-skills) | Explainers, diagrams, whiteboard, isometric | MIT |
 | [iart-ai/data-animation-skills](https://github.com/iart-ai/data-animation-skills) | Animated charts and infographics | MIT |
 | [iart-ai/webgl-animation-skills](https://github.com/iart-ai/webgl-animation-skills) | Three.js, particles, shaders | MIT |
+| [notedit/happy-skills](https://github.com/notedit/happy-skills) | Springs and physics, GSAP, promo videos | MIT |
+| [Boriwatopal/agent-skill-remotion-motion-graphics](https://github.com/Boriwatopal/agent-skill-remotion-motion-graphics) | Logo and brand graphics in Remotion | MIT |
+| [mos-ski/motion-video-skill](https://github.com/mos-ski/motion-video-skill) | Product videos with a hand-made feel | MIT |
+| [anthropics/skills](https://github.com/anthropics/skills) | Design direction, themes, generative art | Each skill has its own. The design ones are Apache-2.0 |
+| [moesuito/claude-skill-design-md](https://github.com/moesuito/claude-skill-design-md) | Writes a visual identity as a `DESIGN.md` file | Apache-2.0 |
 | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | Three.js in depth: light, materials, models | MIT |
 | [gl-transitions/gl-transitions](https://github.com/gl-transitions/gl-transitions) | Shader transitions | MIT |
 | [ashad001/remotion-transitions](https://github.com/ashad001/remotion-transitions) | Custom Remotion transitions | MIT |
