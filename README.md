@@ -71,6 +71,8 @@ You don't need to remember them. Describe what you want, and the assistant can c
 
 `/video-setup full workflow` creates a Remotion project that's ready to edit in. It finds the frame of every spoken word, keeps captions, graphics and sound on it, and takes numbered frames for review. It also has tools to put text behind a person and to hide a face. The code is ours and MIT, and everything it depends on is downloaded from its source.
 
+It can also download the complete collection of specialist skills behind this setup, 60 skills from 19 sources, each from its own author.
+
 ## The reference library
 
 `library/references/` has notes on ten creators, sixteen looks for short video, nine styles, openings, graphics, motion timing, sound, 3D, twelve cover patterns, a finished edit plan and six code examples. They're links and written notes, with no copied footage. The notes say what we saw and what's only our opinion.

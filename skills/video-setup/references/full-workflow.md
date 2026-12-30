@@ -51,4 +51,36 @@ Start with the first group. Add from the others when a job needs them, because a
 
 Links and licenses are in `references/tools.md`. Install with `npx skills add OWNER/REPO --skill NAME`.
 
+## The complete collection
+
+These are all the video and design skills from other authors that the author of this set uses: 60 from 19 sources, plus the ones under the commands. Offer them when someone asks for everything. Show the list, get one yes for it, then run one line at a time and check that the skills appear before the next. Run them in the project folder, and add `-a` with the person's assistant, such as `-a claude-code`.
+
+```bash
+npx skills add remotion-dev/skills --skill remotion-best-practices remotion-captions remotion-create remotion-docs remotion-elements remotion-interactivity remotion-maps remotion-markup remotion-multimedia remotion-render remotion-studio remotion-upgrade
+npx skills add heygen-com/hyperframes --skill hyperframes hyperframes-cli hyperframes-registry media-use reverse-any-video style-sampling figma remotion-to-hyperframes slideshow
+npx skills add iart-ai/motion-design-skills --skill after-effects animation-principles beat-sync-editing color-motion logo-animation motion-art-direction motion-background remotion-video shot-composition
+npx skills add iart-ai/kinetic-typography-skills --skill kinetic-typography
+npx skills add iart-ai/tiktok-video-skills --skill caption-animation short-form-video
+npx skills add blixvip/skills --skill ae-extendscript motion-animate motion-assets motion-design motion-pipeline motion-plan shader-ui thumbnail
+npx skills add whaleyxbt/claude-motion --skill review-loop sound-design web-sims
+npx skills add anthropics/skills --skill algorithmic-art canvas-design frontend-design theme-factory
+npx skills add digitalsamba/agent-video-toolkit --skill ffmpeg remotion
+npx skills add gl-transitions/gl-transitions --skill gl-transitions
+npx skills add ashad001/remotion-transitions --skill remotion-transitions
+npx skills add notedit/happy-skills --skill spring-animation
+npx skills add Boriwatopal/agent-skill-remotion-motion-graphics --skill remotion-motion-graphics
+npx skills add mos-ski/motion-video-skill --skill motion-video
+npx skills add NewTurn2017/make-awesome-video --skill make-awesome-video
+npx skills add dev-isaacmello/extreme-motion-design --skill extreme-motion-design
+npx skills add Vincentwei1021/video-shotcraft --skill video-shotcraft
+npx skills add browser-use/video-use --skill video-use
+npx skills add moesuito/claude-skill-design-md --skill design-md
+```
+
+Left out of the commands on purpose:
+
+- **`effects`**, from Vibha-Ramprakash/claude-video-effects. Its license file says non-commercial and its README allows client work, so the person decides after reading both. `npx skills add Vibha-Ramprakash/claude-video-effects`
+- **`motion-design`**, from whaleyxbt/claude-motion. The one from blixvip/skills has the same name, and the second would replace the first.
+- **Commands for working faster**, from blixvip/skills, such as `asap`, `huh` and `github`. They aren't about video. `npx skills add blixvip/skills --list` shows them.
+
 When two disagree, the project's own `AGENTS.md` wins, then the video's `DESIGN` file.

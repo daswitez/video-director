@@ -13,7 +13,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OTHERS = {"video-use"}  # skills by other people that share our prefix
+OTHERS = {"video-shotcraft", "video-use"}  # skills by other people that share our prefix
 LIBRARY, SKILLS = ROOT / "library", ROOT / "skills"
 CODE = "references/code/"
 NEEDS = {

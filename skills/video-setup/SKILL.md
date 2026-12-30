@@ -58,7 +58,7 @@ On Linux, use the system's package manager, and Node's official instructions if 
 
 **Transcription.** The starter project has it ready, as `npm run words`. In another Remotion project, add `@remotion/install-whisper-cpp` through `npx remotion add` and follow [its page](https://www.remotion.dev/docs/install-whisper-cpp/). With Python, make a virtual environment and run `pip install faster-whisper`. The model downloads on first use, so say its size first.
 
-**Specialist skills** come last, and one at a time:
+**Specialist skills** come last. If someone wants the whole collection, `references/full-workflow.md` has it, with a command for each source. Otherwise, one at a time:
 
 ```bash
 npx skills add OWNER/REPO --list
