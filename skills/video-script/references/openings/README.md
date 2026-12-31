@@ -16,6 +16,7 @@ Each one makes a promise in a different way. The sample lines are invented to sh
 | **The closed object** | Something is opened, without explanation | Hands, an envelope, a box | Investigations, reviews |
 | **The secret** | Show the viewer something the people on screen don't know | A label and an arrow | Games, surprises |
 | **The gap** | Two complete examples, then one that's missing | Three collections, one of them incomplete | Making things, personal projects |
+| **The relief** | Name a worry they have, then show why it's smaller than it seems | A pile of news or tools, then one calm number | Teaching something intimidating |
 | **The clear deal** | "In ten minutes you'll be able to..." | The list, quickly | Tutorials, courses |
 
 ## Seen in real videos
@@ -24,6 +25,8 @@ Each one makes a promise in a different way. The sample lines are invented to sh
 - **Visible amount:** [Dan Koe](https://www.youtube.com/watch?v=HjQzONCwp24&t=0s) turns 365 hours into a pattern of lights.
 - **Clear deal:** [Iman Gadzhi](https://www.youtube.com/watch?v=LqCPwQ1IcA4&t=0s) puts the exchange in the title.
 - **Trailer:** [The Diary Of A CEO](https://www.youtube.com/watch?v=3kuNW8hRc2U&t=0s) spends about 95 seconds on it, and names the guest at about 34.
+- **Act-out, without words:** [Iman Gadzhi](https://www.youtube.com/watch?v=VspUM190O78&t=0s) lights a candle and walks out of the room, in a video about disappearing.
+- **Relief:** [Iman Gadzhi](https://www.youtube.com/watch?v=6o5RTTWlwMQ&t=0s) names the worry, then uses a number to take it away.
 - **Challenge:** [Codie Sanchez](https://www.youtube.com/watch?v=yO5O_ngyA_8&t=0s) holds a $100 bill and explains the whole deal in six seconds.
 - **Challenge, with levels:** [Ryan Trahan](https://www.youtube.com/watch?v=VmqwfEw4UoU&t=0s) shows the levels, the rule and the map in under 30 seconds.
 - **Shared secret:** [Airrack](https://www.youtube.com/watch?v=_LHh3BS9Xx4&t=0s) lets us see who's hiding before the other person knows.

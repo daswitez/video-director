@@ -6,7 +6,7 @@
 | --- | --- |
 | This page | The order, reading scopes, skin, matching, phones and log |
 | `looks.md` | Ten looks, what each is for, and how to build your own |
-| `lessons/` | Two colorists' complete methods, studied one by one from the full transcript |
+| `lessons/` | Three colorists' methods, studied one by one from the full transcript |
 | `learn.md` | Free guides and videos, and what to watch in each |
 
 ## The order
@@ -54,7 +54,11 @@ Eyes adapt. After ten minutes, a green picture looks normal. Scopes don't adapt,
 | **Vectorscope** | Which color, by angle, and how strong, by distance from the center | A cloud pushed to one side, which means a cast |
 | **Histogram** | How much of the picture is dark or bright | A pile against either wall |
 
-Pure black at 0 and pure white at 100 aren't targets. Fog has no black, and a night street has almost no white.
+Choose the scope by the question: waveform for brightness and contrast, parade for balance, vectorscope for too much color, histogram for lost darks. Extreme saturation can look normal on a waveform. `lessons/darren-mostyn.md` reads three real shots this way.
+
+Before correcting a spike, find out what it is. It may be a red sweater.
+
+Pure black at 0 and pure white at 100 aren't targets. Fog has no black, and a night street has almost no white. Moving a warm night to the center of the vectorscope makes it neutral and takes the night away.
 
 ## Skin
 

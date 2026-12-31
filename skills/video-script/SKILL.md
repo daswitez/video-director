@@ -32,7 +32,7 @@ Check each:
 - Each section raises something, answers it, and creates the next question.
 - Connect sections with "but" or "therefore". Where only "and then" fits, move or cut.
 - Put the first useful point early.
-- One example beats three.
+- One example beats three. Let the same one grow through every step.
 - When a section answers something, open the next question in the same line or the one after it. People leave in the gap.
 - Give enough facts for the viewer to make a guess. "You won't believe this" gives none.
 - If the picture already shows it, let the line say something else.

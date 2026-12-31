@@ -1,13 +1,16 @@
 # Story
 
-How to find a story, choose its shape and keep it alive. It combines three videos we studied from beginning to end, plus our own opinion.
+How to find a story, choose its shape and keep it alive. It combines six videos we studied from beginning to end, plus our own opinion.
 
 | File | Useful for |
 | --- | --- |
+| `lessons/tim-runia-five-lines.md` | The first step: five lines, then ten |
 | `lessons/tim-runia.md` | Personal stories, vlogs, anything filmed over days |
 | `lessons/kallaway.md` | Short, business and educational videos |
+| `lessons/iman-gadzhi-disappear.md` | A list carried by one known story |
+| `lessons/iman-gadzhi-rules.md` | Teaching something that makes people feel late |
 
-The third is Gawx Art's Perfect Imperfection, which is described under "The gap" below.
+The sixth is Gawx Art's Perfect Imperfection, which is described under "The gap" below.
 
 ## Two ways to hold someone
 
@@ -52,8 +55,11 @@ The surprise is in line 4. We expected "work faster", and the answer was somewhe
 | **The loop** | Stakes, question, turn, next question, repeated | Case studies, news, Shorts |
 | **The gap** | Two complete things, then one that's missing. The film fills it | Making something, a personal project |
 | **The attempt** | Goal, rules, clock, obstacles, result | Challenges, experiments |
+| **The borrowed story** | A story they know runs under your list, one scene for each part | Advice, steps, rules |
 | **The investigation** | Something doesn't fit, evidence, wrong answer, better answer | Explainers, documentary |
 | **The lesson with a cost** | What I believed, what it cost, what I do now | Advice from experience |
+
+**The borrowed story** solves the usual problem of lists, where nobody needs to hear number four. It needs a story with a change and one clear scene for each part. Three layers take turns: the known story, your own life, and something for the viewer to do. Save your most personal moment for the last part. The full structure is in `lessons/iman-gadzhi-disappear.md`.
 
 **The gap** comes from [Perfect Imperfection](https://www.youtube.com/watch?v=nhoffNIvvnw). We see a collection of cups and one that's homemade, then the same with records. With photo books there's none. The same sentence, finally complete, ends the film.
 
@@ -77,6 +83,9 @@ Put one row per beat and fill it in.
 - **What and why first.** The date and place can come later, unless the place is the point.
 - **Contrast.** Before a loud moment, a quiet one. Before good news, doubt.
 - **One moment instead of a summary.** One morning says more than "those were difficult years".
+- **Leave each part incomplete.** Say what this step can't solve, and the next one becomes necessary.
+- **Show the mistake before the method,** as a small scene people recognize.
+- **Return to the first feeling at the end,** now resolved.
 - **Let the picture talk.** If we can see it, the line can say something else.
 
 ## Try it before filming or editing

@@ -49,7 +49,8 @@ Check in this order, because a problem higher up can't be fixed lower down: **id
 | "I want to do a challenge" or "a vlog that isn't boring" | No rule, no way to lose | Can they say the goal and the limit in one sentence? | `video-youtube` |
 | "I need motion graphics" | An idea that's hard to picture, or a wish for energy | What would the viewer not understand without it? | `video-plan`, then `video-graphics` |
 | "I want 3D" | Same question | Does turning the object explain something? | `video-3d` |
-| "I have hours of footage" | Choosing, not effects | Is there a transcript? | `video-clips`, or `video-youtube` |
+| "I have hours of footage" | Choosing, not effects | Is there a transcript? | `video-edit`, or `video-clips` for short ones |
+| "The cuts feel wrong" or "it's all one speed" | Rhythm never changes, or cuts always land on the beat | Give each part an energy from 1 to 5 | `video-edit` |
 | "The captions are wrong" | Transcription or timing | Read ten seconds against the voice | `video-captions` |
 | "It looks bad after upload" | Export settings, or a file compressed twice | Check size and quality of the file they uploaded | `video-export` |
 | "I want to do this every week" | Repeating the same work by hand | How many steps repeat? | `video-setup`, full workflow |

@@ -26,4 +26,6 @@ View counts are from that same day. For short videos, we looked at 36 frames fro
 
 Remy Gaskell, Ryan Trahan, Airrack and the challenge page were added on December 31, 2026. We looked at 24 frames of the first minute, and for the first three creators 24 more across one whole video. Their cuts were counted by a script over about 14 seconds, so they're estimates, and fast camera movement can inflate them.
 
+Two long videos by Iman Gadzhi were studied again on that day, complete and with their transcripts.
+
 Gawx Art was also added on December 31, 2026. That page is based on one whole video, with its full transcript.

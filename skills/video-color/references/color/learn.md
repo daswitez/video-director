@@ -17,7 +17,7 @@ Everything here is free. Start with one, and grade a real clip the same day.
 
 ## Watch
 
-We studied the first two completely, and `lessons/` has a summary of each. The rest we chose from their chapters and descriptions, so judge them yourself.
+We studied the ones by Cullen Kelly, Waqas Qazi and Darren Mostyn completely, and `lessons/` has a summary of each. The rest we chose from their chapters and descriptions, so judge them yourself.
 
 | Video | Watch it for |
 | --- | --- |

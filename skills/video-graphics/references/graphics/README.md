@@ -7,12 +7,14 @@ Start from what the sentence is doing, then choose the form.
 | Listing things | Items that arrive on each word and stay | A new screen per item |
 | Comparing | Two things side by side at the same scale | Two separate graphics |
 | Giving a number | The number large, or the amount as a shape | A counter that spins for no reason |
+| Telling a fact with several steps | One drawing that changes several times | A new drawing for each sentence |
 | Explaining a process | One path, with one step lit at a time | The full diagram at once |
 | Rejecting an idea | The idea, struck through, then its replacement | A red X with a buzzer |
 | Proving something | The real screenshot, zoomed to the part that matters | A redrawn version presented as real |
 | Showing software | The real interface, simplified, with one thing moving | The whole screen at reading size |
 | Quoting | The words, the person and the source | A quote with no source |
 | Changing topic | A new place, light or full-screen title | A flashy transition |
+| Moving through numbered parts | All the parts as cards, with the later names hidden until they begin, [like this](https://www.youtube.com/watch?v=6o5RTTWlwMQ&t=246s) | A new numbered title that doesn't say how many are left |
 | Being honest or emotional | Nothing | Anything |
 
 ## Ways to place them

@@ -5,6 +5,7 @@
 ## Watched
 
 - [Disappear & Come Back Unrecognizable In 90 Days](https://www.youtube.com/watch?v=VspUM190O78), 20:47
+- [How To Make Your Life 10X Easier With AI](https://www.youtube.com/watch?v=6o5RTTWlwMQ), 27:25, complete
 - [Give Me 24 minutes, I'll Give You 1,000+ hours of Claude Knowledge](https://www.youtube.com/watch?v=LqCPwQ1IcA4)
 
 ## What happens
@@ -24,6 +25,22 @@
 - Interface cards float with a little depth.
 - His own past footage works as proof.
 - The topic is divided into clear chapters. The first video has six numbered steps.
+
+## A second kind of long video: one set, one color
+
+[How To Make Your Life 10X Easier With AI](https://www.youtube.com/watch?v=6o5RTTWlwMQ) is easier to copy than the cinematic ones, because it was filmed in one place.
+
+- **Two cameras, one wall.** One from the front, and a closer one from the side. The wall goes from cyan to red, and the clothes are black, so the face is always the clearest thing.
+- **One graphic color.** Everything drawn is yellow on black, and red means a problem. It stays readable next to a very colorful wall.
+- **The first minute is the expensive one.** About half of the frames we sampled were full-screen graphics or illustration. In the rest of the video it was about one in five.
+- **More cuts in the middle, fewer at the end.** We estimate 17 changes in the first minute, 28 in the minute at 10:00, and 7 at 24:00, when the advice is more personal. Our script counts some graphics as cuts.
+- **One graphic, several moments.** A map of small buildings appears one at a time. One gets a yellow light, then the rest turn red as [the number reaches 80%](https://www.youtube.com/watch?v=6o5RTTWlwMQ&t=26s). That's ten seconds from one drawing.
+- **[Locked chapters](https://www.youtube.com/watch?v=6o5RTTWlwMQ&t=246s).** The three rules are cards on a staircase. Until we reach them, the names are dots, like a password. A line of light runs to the next card and [its name is revealed](https://www.youtube.com/watch?v=6o5RTTWlwMQ&t=1036s). We always know how much is left, and we never see the answer early.
+- **Lists sit beside the face,** on a soft dark gradient, one line for each thing said. There's no need to leave the speaker.
+- **Comparisons are acted out.** The wrong destination is [a real-looking route](https://www.youtube.com/watch?v=6o5RTTWlwMQ&t=316s) that turns red.
+- **An example is typed live** in a [simple chat window](https://www.youtube.com/watch?v=6o5RTTWlwMQ&t=1191s), at reading speed.
+
+How both videos are written is in the `story/lessons` folder of `video-story`: `iman-gadzhi-disappear.md` and `iman-gadzhi-rules.md`.
 
 ## Short videos
 
@@ -53,6 +70,7 @@ Older examples: [a lifestyle Reel from his main account](https://www.instagram.c
 - **Act the idea out.** A character doing something is stronger than an icon.
 - **Light is the transition.** Moving to another room resets attention without an effect.
 - **Small text can feel more confident** than huge captions.
+- **Hide the names of what's coming.** Show how many parts there are, and reveal each one when it begins.
 - **Proof beats decoration.** Real old footage does more than stock.
 - **In short clips, the moment is the edit.** Most of the work is choosing 25 good seconds and cutting to the right face.
 - **Give each format its own home.** Separate accounts or series let people follow the kind they like. Start with one, because each needs regular posts.

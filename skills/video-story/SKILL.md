@@ -29,11 +29,11 @@ If there's no conflict, say so. Perhaps it's a useful lesson and not a story, an
 
 ## Give it a shape
 
-The same file has six shapes, and compares a quiet way of holding people with a fast one. Suggest two that really differ, say how each would begin and end, and recommend one.
+The same file has seven shapes, and compares a quiet way of holding people with a fast one. Suggest two that really differ, say how each would begin and end, and recommend one.
 
 Write the last line now, then the first one. The first can ask what the last one answers.
 
-For detail, there are lessons in `references/story/lessons/`: Tim Runia for personal stories and films, Kallaway for short and business videos.
+For detail, there are lessons in `references/story/lessons/`: Tim Runia for the five lines, personal stories and films, Kallaway for short and business videos, and two by Iman Gadzhi for advice and teaching. If they have a list, look at the borrowed story.
 
 ## Check the tension
 
@@ -51,9 +51,9 @@ Suggest changing the order before writing anything new. Often the story is there
 
 Save `story.md` in the project with the promise, the five lines, the shape, the beats, the first and last lines, and any scene that's still missing. Then:
 
-1. `video-script` for the words, the openings and the cuts.
+1. `video-script` for the words and the openings.
 2. A rough voice recording with music, before filming or editing. Listen with eyes closed and mark where attention leaves.
-3. `video-plan` for what's on screen.
+3. `video-edit` if there's footage, then `video-plan` for what's on screen.
 
 ## When a second opinion helps
 

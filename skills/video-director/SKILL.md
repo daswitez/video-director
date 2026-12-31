@@ -23,6 +23,7 @@ Look at the project first: footage, transcript, `edit-plan.md`, a brand folder, 
 | An experience, idea or footage with no story, or a video that feels flat | `/video-story` |
 | A story with no script, or a weak opening | `/video-script` |
 | A script or transcript, ready to plan | `/video-plan` |
+| Raw footage with no order, or cuts that don't flow | `/video-edit` |
 | A Reel, TikTok or Short | `/video-shorts` |
 | A YouTube video or other long video | `/video-youtube` |
 | A long video to turn into short ones | `/video-clips` |
@@ -41,7 +42,7 @@ Look at the project first: footage, transcript, `edit-plan.md`, a brand folder, 
 1. **Brief.** Purpose, viewer, platform, length, material. Work out what you can from the files, and ask only what would change the edit, in one message.
 2. **Plan.** Use `video-plan`, with `video-shorts` or `video-youtube` for the format.
 3. **Show it early.** Stills of the key moments, or one finished scene. Get a reaction before building the rest.
-4. **Build.** Correct the color of the chosen shots with `video-color` before putting graphics over them. Choose an engine and specialists with `references/skill-map.md`.
+4. **Build.** Get the order and rhythm right with `video-edit` first. Correct the color of the chosen shots with `video-color` before putting graphics over them. Choose an engine and specialists with `references/skill-map.md`.
 5. **Review, then export.**
 
 A small fix skips most of this. Make the change, check it, and stop.

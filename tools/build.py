@@ -25,6 +25,7 @@ NEEDS = {
     "video-cover": ["references/skill-map.md", "references/covers", CODE + "cover.tsx", "scripts/cover_check.py"],
     "video-diagnosis": ["references/skill-map.md", "references/tools.md", "scripts/check_setup.py"],
     "video-director": ["references/skill-map.md", "references/tools.md"],
+    "video-edit": ["references/editing", "scripts/pacing.py", "scripts/rough_cut.py"],
     "video-export": ["references/skill-map.md", "scripts/export_video.py"],
     "video-graphics": ["references/skill-map.md", "references/graphics", "references/motion", CODE + "vertical-builder.tsx", CODE + "word-sync.tsx"],
     "video-plan": ["references/skill-map.md", "references/edit-plans", "references/motion", CODE + "word-sync.tsx"],
