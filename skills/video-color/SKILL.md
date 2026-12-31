@@ -24,7 +24,9 @@ It prints brightness, saturation and casts in plain words, and saves `scopes.jpg
 
 ## 2. Correct
 
-Use one good shot per scene, then match the rest to it. In order: convert, exposure, balance, contrast, saturation.
+Use one good shot per scene, the one where the subject is clearest, then match the rest to it. In order: convert, exposure, balance, contrast, saturation. At each step ask whether anything is needed, because often nothing is.
+
+For a series with the same camera and room, choose the look first and correct while seeing it. For a single scene, correct first and add the look last. `references/color/README.md` compares both, and `references/color/lessons/` has two colorists' full methods.
 
 ```bash
 python SKILL_FOLDER/scripts/color_look.py preview shot.mp4 --at 4 --exposure 0.3 --warm 8 --look none --out try.jpg

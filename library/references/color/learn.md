@@ -17,7 +17,7 @@ Everything here is free. Start with one, and grade a real clip the same day.
 
 ## Watch
 
-We looked at frames from the first two. The rest we chose from their chapters and descriptions, so judge them yourself.
+We studied the first two completely, and `lessons/` has a summary of each. The rest we chose from their chapters and descriptions, so judge them yourself.
 
 | Video | Watch it for |
 | --- | --- |

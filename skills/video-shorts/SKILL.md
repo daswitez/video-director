@@ -43,7 +43,7 @@ Recommend one and say why. "Make it like Devin Jatho" usually means Builder or I
 | By 1 second | What's this about, with the sound off? |
 | By 3 seconds | Why stay? A gap, a surprise, or something unfinished |
 
-Use a short title of about two to five words. It should add to what's said, not repeat it. For the words, use `video-script`.
+Use a short title of about two to five words. It should add to what's said, not repeat it. For the words, use `video-script`. If it informs but doesn't hold anyone, use `video-story` first.
 
 ## 3. Plan the rest
 

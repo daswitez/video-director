@@ -9,6 +9,7 @@ Examples to study and point at when words aren't enough. "Like the opening in nu
 | `styles/` | Directions, with settings to start from | Choosing how the video should feel |
 | `cinematic/` | Fifteen films by topic, with measured color and pace, and ideas from creative creators | It should feel like a film, or the topic is new to you |
 | `color/` | Correction, scopes, skin, matching, ten looks, and where to learn | Footage looks wrong, or needs a feeling |
+| `story/` | Five lines, six shapes, a tension check, and two storytelling lessons | It's information and not yet a story |
 | `openings/` | Ways to start a video | Planning the first 30 seconds |
 | `graphics/` | On-screen visuals and the idea each one suits | Deciding what to show |
 | `motion/` | Timing in numbers, rhythm, and how effects are built | Animating anything |

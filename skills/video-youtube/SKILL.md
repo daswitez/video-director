@@ -10,6 +10,8 @@ In a long video, the viewer already chose to click. The edit has to keep the pro
 
 ## How to approach it
 
+If the script is only information, or the footage has no story yet, `video-story` comes first.
+
 1. **Divide it into chapters** and write what each one pays off.
 2. **Choose a base style** from `references/styles/README.md`. If they want it cinematic, `references/cinematic/README.md` has fifteen films by topic, from food to sport, and `references/cinematic/creative.md` has ideas that need little equipment.
 3. **Spend the design time unevenly:** most on the first minute, then on two or three key moments. The rest can be simple and good.

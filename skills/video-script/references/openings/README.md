@@ -15,6 +15,7 @@ Each one makes a promise in a different way. The sample lines are invented to sh
 | **The challenge** | Start, goal, time limit and rules | The object at stake, held up | Experiments, tests |
 | **The closed object** | Something is opened, without explanation | Hands, an envelope, a box | Investigations, reviews |
 | **The secret** | Show the viewer something the people on screen don't know | A label and an arrow | Games, surprises |
+| **The gap** | Two complete examples, then one that's missing | Three collections, one of them incomplete | Making things, personal projects |
 | **The clear deal** | "In ten minutes you'll be able to..." | The list, quickly | Tutorials, courses |
 
 ## Seen in real videos
@@ -28,6 +29,7 @@ Each one makes a promise in a different way. The sample lines are invented to sh
 - **Shared secret:** [Airrack](https://www.youtube.com/watch?v=_LHh3BS9Xx4&t=0s) lets us see who's hiding before the other person knows.
 - **Sentence over three shots:** [Remy Gaskell](https://www.youtube.com/watch?v=PTN0VMcuRV4&t=0s) says who, what and where in seven seconds, then shows the month.
 - **Closed object:** [Johnny Harris](https://www.youtube.com/watch?v=axRhjqd-rus&t=0s) opens envelopes before saying what the video is about.
+- **Gap:** [Gawx Art](https://www.youtube.com/watch?v=nhoffNIvvnw&t=0s) shows a collection and a homemade piece, twice. The third time, the homemade piece doesn't exist.
 - **Calm place first:** [Ali Abdaal](https://www.youtube.com/watch?v=PiwBdhcpsxQ&t=0s) starts with quiet location shots before talking.
 
 ## A shape for the first 30 seconds
@@ -39,4 +41,4 @@ Each one makes a promise in a different way. The sample lines are invented to sh
 
 ## Test it
 
-Watch the first five seconds without sound, then listen without the picture. Each should make someone curious. If the video gets better when it starts at the second sentence, start there.
+Watch the first five seconds without sound, then listen without the picture. Each should make someone curious. The rest of the story is planned with `video-story`. If the video gets better when it starts at the second sentence, start there.

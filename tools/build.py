@@ -33,6 +33,7 @@ NEEDS = {
     "video-setup": ["references/tools.md", "references/full-workflow.md", "scripts/check_setup.py"],
     "video-shorts": ["references/skill-map.md", "references/short-form", CODE + "vertical-builder.tsx", CODE + "vertical-captions.tsx", "scripts/safe_zone.py"],
     "video-sound": ["references/skill-map.md", "references/sound"],
+    "video-story": ["references/story"],
     "video-study": ["references/skill-map.md", "references/cinematic", "references/creators", "scripts/pacing.py"],
     "video-youtube": ["references/skill-map.md", "references/cinematic", "references/styles", "references/openings", "references/creators"],
 }

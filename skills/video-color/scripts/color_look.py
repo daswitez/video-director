@@ -83,7 +83,7 @@ def correct(c, a):
         light = clamp(v) ** 2.4 * gain
         if gain > 1 and light > .6:  # roll into white
             light = .6 + .4 * (1 - 2.718281828 ** (-(light - .6) / .4))
-        out.append(contrasted(light ** (1 / 2.4), a.contrast))
+        out.append(contrasted(light ** (1 / 2.4), a.contrast, .435))  # middle gray, so brightness stays put
     return [clamp(v) for v in saturate(out, a.saturation)]
 
 

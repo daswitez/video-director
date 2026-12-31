@@ -20,7 +20,8 @@ Look at the project first: footage, transcript, `edit-plan.md`, a brand folder, 
 | Nothing installed, or something is broken | `/video-setup` |
 | No defined look | `/video-brand` |
 | A video they admire | `/video-study` |
-| An idea with no script, or a weak opening | `/video-script` |
+| An experience, idea or footage with no story, or a video that feels flat | `/video-story` |
+| A story with no script, or a weak opening | `/video-script` |
 | A script or transcript, ready to plan | `/video-plan` |
 | A Reel, TikTok or Short | `/video-shorts` |
 | A YouTube video or other long video | `/video-youtube` |

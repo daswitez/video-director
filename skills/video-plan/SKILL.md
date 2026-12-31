@@ -10,6 +10,8 @@ A plan turns a transcript into decisions. It's a short table that anyone can rea
 
 ## Before the table
 
+If nothing is filmed yet, a rough voice recording with music on the timeline shows where the story drags, before anyone builds a graphic.
+
 Write these in a few lines:
 
 - **Promise:** what the viewer will get, in one sentence. It should match the title and thumbnail.

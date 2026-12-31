@@ -95,7 +95,7 @@ The numbers are averages from 24 frames of each video: **middle** is how bright 
 [Perfect Imperfection](https://www.youtube.com/watch?v=nhoffNIvvnw), Gawx Art, 16:13.
 - **What happens:** gray-teal rooms where a red or yellow object always stands out, light through blinds, hands building things, and tiny red subtitles.
 - **Why it works:** the object being made is the brightest color, so we follow it through every scene.
-- **Use it when:** someone makes things. Clear the background, and choose the color of the object first.
+- **Use it when:** someone makes things. Clear the background, and choose the color of the object first. How the story is built is in `creators/gawx-art.md`.
 
 ## Idea
 [We Are All Artists](https://www.youtube.com/watch?v=_tbcsJHdFfs), Julian Tsai, 9:03.

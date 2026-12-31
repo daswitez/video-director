@@ -6,6 +6,7 @@
 | --- | --- |
 | This page | The order, reading scopes, skin, matching, phones and log |
 | `looks.md` | Ten looks, what each is for, and how to build your own |
+| `lessons/` | Two colorists' complete methods, studied one by one from the full transcript |
 | `learn.md` | Free guides and videos, and what to watch in each |
 
 ## The order
@@ -15,7 +16,7 @@
 | 1. Convert | Is it log or HDR? Turn it into normal color first | Color management, or the camera maker's LUT |
 | 2. Exposure | Is the important thing bright enough? | Exposure, offset |
 | 3. Balance | Do white things look white, in this light? | Temperature and tint |
-| 4. Contrast | Are there real darks, without losing hair and clothes? | Contrast and pivot, curves |
+| 4. Contrast | Are there real darks, without losing hair and clothes? | Contrast, with the pivot on middle gray so brightness stays put |
 | 5. Match | Do neighboring shots belong together? | Compare with one chosen shot |
 | 6. Fix parts | Is one color or area distracting? | Hue curves, masks |
 | 7. Look | What should it feel like? | Wheels, curves or a LUT, at partial strength |
@@ -24,6 +25,23 @@
 Colorists argue about details, and most of them agree on the shape: convert, then balance, then style. Large corrections go before small ones, since fixing exposure often fixes half of the rest.
 
 Do steps 1 to 4 on one good shot of each scene. Match the others to it. Then put one look over everything.
+
+### Look first or look last?
+
+Two colorists we studied closely, Cullen Kelly and Waqas Qazi, agree on nearly everything: convert properly, use the same named steps on every shot, set exposure for the subject, one tool per job, and never repair with a LUT. They differ on when the look goes on.
+
+| | Look last (`lessons/waqas-qazi.md`) | Look first, work under it (`lessons/cullen-kelly.md`) |
+| --- | --- | --- |
+| **How** | Match everything neutrally, then add the look on top | Choose the look early, keep it at the end of the chain, and correct while seeing it |
+| **Good for** | One scene, a new client, a look not decided yet | A series, one camera and room, many shots |
+| **Risk** | The look changes the balance, and shots need a second pass | A wrong look bends every correction |
+
+In both cases the look sits after the corrections in the chain, and it's identical on every shot.
+
+### Two rules that save the most work
+
+- **React.** At each step ask if anything is needed. Often it isn't.
+- **Darken what distracts** before brightening the subject. If exposure was set for the subject, it's already right.
 
 ## Reading scopes
 
@@ -44,6 +62,7 @@ Pure black at 0 and pure white at 100 aren't targets. Fog has no black, and a ni
 - **Brightness depends on the person and the scene.** Printed charts give ranges by ethnicity, and they're rough. A better test: does this person look like themselves, in this light? Deep skin shouldn't be lifted until it goes gray, and pale skin shouldn't be pushed until it's flat.
 - Highlights on deep skin carry its shape. Keep them, and keep the color in the darker parts.
 - Grade the whole picture first. Isolate skin only if it's still wrong, because a hard selection shows on moving faces.
+- Hands count as skin. When the face is hidden or small, compare hands between shots.
 - If a look damages skin, lower its strength before trying to repair it.
 
 ## Matching shots
@@ -52,7 +71,8 @@ Pure black at 0 and pure white at 100 aren't targets. Fog has no black, and a ni
 2. Put both side by side, as still images.
 3. Match brightness first, then contrast, then temperature and tint, then saturation.
 4. Compare the same thing in both: a face, a wall, a shirt.
-5. Watch the cut itself, twice, with your eyes relaxed. If you don't notice it, stop.
+5. Use false color, if the editor has it, on one thing that appears in every shot, such as a hand. Different bands mean different exposure.
+6. Watch the cut itself, twice, with your eyes relaxed. If you don't notice it, stop.
 
 Two shots with different subjects **should** measure differently. A person by a window and the street outside don't need the same waveform.
 
