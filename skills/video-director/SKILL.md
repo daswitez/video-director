@@ -1,6 +1,6 @@
 ---
 name: video-director
-description: Directs a video from idea to export and chooses which skill or tool handles each part. Use this first whenever someone wants to make, edit or improve a video and hasn't named a specific step, asks what to do next, wants to edit like a creator, or asks which video tool or skill to use.
+description: The place to start for any video. Finds out where the project is, runs it step by step from idea to export, and brings in the right skill or tool for each part. Use this first whenever someone wants to make, edit or finish a video, a Reel, a Short or a YouTube video and hasn't asked for one specific step, or asks what to do next. When something feels wrong with a video and they don't know what, use video-diagnosis.
 license: MIT
 ---
 
@@ -12,35 +12,74 @@ The idea behind everything here: **editing is choosing.** A visual earns its pla
 
 ## Find where they are
 
-Look at the project first: footage, transcript, `edit-plan.md`, a brand folder, `video-setup.md`. Then join them at that point. Someone with a finished cut doesn't need a brief.
+Look at the project first: footage, transcript, `story.md`, `edit-plan.md`, a brand folder, `video-setup.md`. Then join them at that point. Someone with a finished cut doesn't need a brief.
 
-| They have or want | Go to |
+**Before filming**
+
+| They have or want | Use |
 | --- | --- |
-| A vague problem, or no idea which skill fits | `/video-diagnosis` |
-| Nothing installed, or something is broken | `/video-setup` |
-| No defined look | `/video-brand` |
-| A video they admire | `/video-study` |
-| An experience, idea or footage with no story, or a video that feels flat | `/video-story` |
-| A story with no script, or a weak opening | `/video-script` |
-| A script or transcript, ready to plan | `/video-plan` |
-| Raw footage with no order, or cuts that don't flow | `/video-edit` |
-| A Reel, TikTok or Short | `/video-shorts` |
-| A YouTube video or other long video | `/video-youtube` |
-| A long video to turn into short ones | `/video-clips` |
-| Subtitles or captions | `/video-captions` |
-| Animated visuals or type | `/video-graphics` |
-| A 3D shot | `/video-3d` |
-| Flat, dull or mismatched color, log footage, or a cinematic look | `/video-color` |
-| Music, effects or a voice that's hard to hear | `/video-sound` |
-| A YouTube thumbnail or Reel cover | `/video-cover` |
-| A render to check | `/video-review` |
-| Final files for each platform | `/video-export` |
-| Results from a published video | `/video-learn` |
+| An idea or an experience, and no story yet | `video-story` |
+| A story, and they need the words or a better opening | `video-script` |
+| A video they admire | `video-study` |
+| No defined look | `video-brand` |
+
+**Making it**
+
+| They have or want | Use |
+| --- | --- |
+| Raw footage | `video-edit` |
+| To decide what's on screen, and when | `video-plan` |
+| A Reel, TikTok or Short | `video-shorts` |
+| A long video | `video-youtube` |
+| Short clips from a long video | `video-clips` |
+
+**Finishing it**
+
+| They have or want | Use |
+| --- | --- |
+| Wrong, dull or mismatched color, or a look | `video-color` |
+| A voice that's hard to hear, music or effects | `video-sound` |
+| Animated graphics or type | `video-graphics` |
+| A 3D shot | `video-3d` |
+| Captions or subtitles | `video-captions` |
+| A thumbnail or Reel cover | `video-cover` |
+| To know if it's ready | `video-review` |
+| Files to upload | `video-export` |
+
+**At any time**
+
+| They have or want | Use |
+| --- | --- |
+| A tool that's missing or broken | `video-setup` |
+| Something feels wrong, and they don't know what | `video-diagnosis` |
+| Results from a published video | `video-learn` |
+
+Four are easy to confuse. **Story** is what happens. **Script** is the words. **Edit** is which footage, in what order. **Plan** is what we add on top.
+
+## How to talk to them
+
+- Use their language, also in the files you write for them. Keep file and command names as they are.
+- Do the technical part yourself. Say what you're doing in one plain sentence, without asking them to run commands you can run.
+- Ask at most three questions, together, and suggest an answer for each. If they don't know, choose the simplest and continue.
+- Finish each step by showing something they can look at, and name one next step.
+- Taste is theirs. Recommend and say why, and when they prefer something else, do it well.
+
+## The shortest way to a finished video
+
+For a simple video of someone talking, five steps are enough, and none needs an animation program:
+
+1. `video-edit`: write down what's said, choose the good parts and join them.
+2. `video-color` and `video-sound`: only what's needed.
+3. `video-captions`: on the finished cut.
+4. `video-review`: look at real frames.
+5. `video-export`: the final file.
+
+Use this when they want something done today, or when they aren't sure. Add graphics later if a sentence really needs one.
 
 ## A full video
 
 1. **Brief.** Purpose, viewer, platform, length, material. Work out what you can from the files, and ask only what would change the edit, in one message.
-2. **Plan.** Use `video-plan`, with `video-shorts` or `video-youtube` for the format.
+2. **Story and plan.** Use `video-story` if it's only information. Then `video-plan`, with `video-shorts` or `video-youtube` for the format.
 3. **Show it early.** Stills of the key moments, or one finished scene. Get a reaction before building the rest.
 4. **Build.** Get the order and rhythm right with `video-edit` first. Correct the color of the chosen shots with `video-color` before putting graphics over them. Choose an engine and specialists with `references/skill-map.md`.
 5. **Review, then export.**

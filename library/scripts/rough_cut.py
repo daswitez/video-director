@@ -2,9 +2,11 @@
 """Join chosen parts of several videos into one rough cut, to watch before polishing.
 
 Usage: python rough_cut.py LIST.csv [--out rough-cut.mp4] [--size 1280x720] [--fps 30]
-                           [--music FILE] [--music-db -20]
+                           [--fill] [--music FILE] [--music-db -20]
 
-LIST.csv needs the columns file, start, end. A note column is optional.
+LIST.csv needs the columns file, start, end. The columns note and x are optional.
+--fill crops each shot to fill the frame, such as horizontal footage in a vertical video. Then x says where
+the important thing is, from 0 at the left to 1 at the right. Without it, the middle is kept.
 Times can be seconds (12.5) or 1:02.5. Paths are relative to the list.
 Never changes the originals or replaces a file. Needs FFmpeg.
 """
@@ -73,7 +75,13 @@ def read_list(path):
             sys.exit(f"Line {number}: {row['file']} ends at {length:.2f} s")
         if end - start < .05:
             sys.exit(f"Line {number}: end must be after start")
-        parts.append((source, start, end, sound, (row.get("note") or "").strip()))
+        try:
+            focus = float((row.get("x") or "").strip() or .5)
+            if not 0 <= focus <= 1:
+                raise ValueError
+        except ValueError:
+            sys.exit(f"Line {number}: x goes from 0 to 1")
+        parts.append((source, start, end, sound, (row.get("note") or "").strip(), focus))
     return parts
 
 
@@ -83,6 +91,7 @@ def main():
     ap.add_argument("--out", type=Path, default=None)
     ap.add_argument("--size", default="1280x720", help="1280x720, or 720x1280 for vertical")
     ap.add_argument("--fps", type=float, default=30)
+    ap.add_argument("--fill", action="store_true", help="crop to fill the frame instead of adding borders")
     ap.add_argument("--music", type=Path)
     ap.add_argument("--music-db", type=float, default=-20)
     a = ap.parse_args()
@@ -102,15 +111,17 @@ def main():
     with tempfile.TemporaryDirectory() as folder:
         pieces, clock = [], 0.0
         print("Rough cut:")
-        for i, (source, start, end, sound, note) in enumerate(parts):
+        for i, (source, start, end, sound, note, focus) in enumerate(parts):
             frames = max(1, round((end - start) * a.fps))
             length = frames / a.fps
             silent = ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
+            fit = (f"scale={width}:{height}:force_original_aspect_ratio=increase:force_divisible_by=2,"
+                   f"crop={width}:{height}:x='clip(iw*{focus}-ow/2,0,iw-ow)'" if a.fill else
+                   f"scale={width}:{height}:force_original_aspect_ratio=decrease:force_divisible_by=2,pad={width}:{height}:-1:-1")
             piece = Path(folder) / f"{i:04d}.mkv"
             run(["ffmpeg", "-v", "error", "-ss", f"{start}", "-i", str(source), *([] if sound else silent),
                  "-map", "0:v:0", "-map", "0:a:0" if sound else "1:a:0",
-                 "-vf", f"scale={width}:{height}:force_original_aspect_ratio=decrease:force_divisible_by=2,"
-                        f"pad={width}:{height}:-1:-1,setsar=1,fps={a.fps},tpad=stop=-1:stop_mode=clone,format=yuv420p",
+                 "-vf", f"{fit},setsar=1,fps={a.fps},tpad=stop=-1:stop_mode=clone,format=yuv420p",
                  "-af", f"aresample=48000,aformat=channel_layouts=stereo,apad,afade=t=in:d={FADE},"
                         f"afade=t=out:st={max(0, length - FADE):.4f}:d={FADE}",
                  "-frames:v", str(frames), "-t", f"{length:.6f}", "-c:v", "libx264", "-preset", "veryfast",

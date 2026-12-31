@@ -6,6 +6,10 @@ license: MIT
 
 # Captions
 
+`SKILL_FOLDER` below means the folder that holds this file. If `python` isn't found, try `python3`.
+
+Caption the finished cut. If the edit changes later, its times change too.
+
 ## Choose the kind
 
 | Kind | Best for |
@@ -20,8 +24,12 @@ Large animated captions aren't a rule. In the short videos we studied, one creat
 
 ## Get the words right
 
-1. Transcribe with word timing. `video-setup` covers the tools, and its starter project does it with `npm run words`.
-2. Correct names, brands, numbers and slang by hand. A wrong name is the mistake people notice most.
+1. Transcribe the final cut with word timing:
+   ```bash
+   python SKILL_FOLDER/scripts/transcribe.py cut.mp4 --model small
+   ```
+   Say the language with `--language es` if you know it. The starter project in `video-setup` uses `npm run words` instead.
+2. Correct names, brands, numbers and slang in `cut.words.json`, without changing the times. A wrong name is the mistake people notice most.
 3. Keep the words in one file and generate everything from it.
 4. Match what was said. Removing "um" is fine. Changing the meaning isn't.
 
@@ -42,7 +50,24 @@ Large animated captions aren't a rule. In the short videos we studied, one creat
 
 Highlight only a word that changes the meaning, such as the number, the contrast or the answer. With two speakers, a color for each is clearer than names. Leave laughter and silence without captions. Explain an unusual term in small text under it.
 
-`references/code/vertical-captions.tsx` groups words into phrases and highlights chosen ones.
+## Make them
+
+**A subtitle file,** for YouTube and long video:
+
+```bash
+python SKILL_FOLDER/scripts/captions.py srt cut.words.json
+```
+
+**Text on the video,** without any other program. Look at one image first, then make the whole video:
+
+```bash
+python SKILL_FOLDER/scripts/captions.py burn cut.mp4 cut.words.json --at 5 --key "first,task" --out test.jpg
+python SKILL_FOLDER/scripts/captions.py burn cut.mp4 cut.words.json --key "first,task" --out cut-captions.mp4
+```
+
+`--font`, `--color`, `--key-color`, `--size`, `--height`, `--words` and `--plate` change the look. Use the person's brand. The font must be installed on the computer, or another one replaces it.
+
+**In Remotion,** for captions that move or share the screen with graphics, `references/code/vertical-captions.tsx` groups words into phrases and highlights chosen ones.
 
 ## When to call a specialist
 

@@ -3,6 +3,7 @@
 
 Usage: python check_setup.py [project folder]
 """
+import importlib.util
 import json
 import os
 import re
@@ -68,6 +69,7 @@ def main():
         ("Python", sys.version.split()[0]),
         ("Whisper (whisper.cpp)", version("whisper-cli", "--help") and "found"),
         ("Whisper (Python)", version("whisper", "--help") and "found"),
+        ("faster-whisper", importlib.util.find_spec("faster_whisper") and "found"),
         ("WhisperX", shutil.which("whisperx") and "found"),
         ("Blender", version("blender", "--version")),
         ("NVIDIA GPU", version("nvidia-smi", "--query-gpu=name", "--format=csv,noheader")),

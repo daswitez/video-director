@@ -31,7 +31,7 @@ One specialist per job, and usually no more than two or three in a video.
 | Synced talking head, templates, many versions of one video | **Remotion** | Reusable components and exact control by frame |
 | Someone who knows HTML and CSS but not React | **HyperFrames** | Plain web files, no build step |
 | They want ready-made blocks to adapt | **HyperFrames** | Its registry has hundreds |
-| Cuts, trims, resizing, audio, subtitles from a file | **FFmpeg** alone | An animation engine would be extra work |
+| Cuts, vertical crops, captions, color, audio | **FFmpeg** alone, through the scripts in `video-edit`, `video-captions`, `video-color` and `video-export` | An animation engine would be extra work |
 | Realistic 3D or complex models | **Blender**, then import the render | Three.js gets slow and hard to light |
 | They finish in Premiere, Resolve, Final Cut or CapCut | Any, exporting transparent graphics | The person keeps control of the final edit |
 

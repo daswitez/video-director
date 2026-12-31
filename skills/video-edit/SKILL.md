@@ -17,7 +17,7 @@ Look for `story.md` or `edit-plan.md` in the project. If neither exists, ask wha
 ## See the material
 
 1. List the files with their length, size and frame rate. Never change or move the originals.
-2. Get the words with their times. The `video-setup` skill has Whisper.
+2. Get the words with their times: `python SKILL_FOLDER/scripts/transcribe.py interview.mp4`. It needs `faster-whisper`, which `video-setup` can install.
 3. Look at frames from each clip. A few are enough for a still shot, and more when something happens.
 4. Say what you couldn't judge. From frames and text you can't hear the tone or feel the pace, so ask the person about the takes that matter most.
 
@@ -40,7 +40,7 @@ Join it into a draft:
 python SKILL_FOLDER/scripts/rough_cut.py cuts.csv --out rough-cut-1.mp4
 ```
 
-It accepts mixed sizes and frame rates, clips without sound, `--music FILE` and `--size 720x1280` for vertical. The list is the edit, so changing the order means moving a line. If they finish in another editor, the list also works as a cut sheet.
+It accepts mixed sizes and frame rates, clips without sound, `--music FILE` and `--size 1080x1920 --fill` to turn horizontal footage into vertical. With `--fill`, an extra column `x` says where the important thing is, from 0 at the left to 1 at the right. The list is the edit, so changing the order means moving a line. If they finish in another editor, the list also works as a cut sheet.
 
 ## Watch, then remove
 
@@ -62,4 +62,4 @@ Run `python SKILL_FOLDER/scripts/pacing.py rough-cut-1.mp4` for a sheet of frame
 
 ## What comes next
 
-When the order is settled: `video-color` for the shots that stayed, `video-sound`, then `video-plan` and `video-graphics` if it needs them, and `video-captions` last. Say which cuts you made, what you left out, and what a person should still listen to.
+When the order is settled: `video-color` for the shots that stayed, `video-sound`, then `video-plan` and `video-graphics` if it needs them, and `video-captions` last. Transcribe the finished cut again for captions, because the times are new. For a simple video, make the last draft with `--size 1920x1080` or `1080x1920`, and it can go straight to those steps. Say which cuts you made, what you left out, and what a person should still listen to.

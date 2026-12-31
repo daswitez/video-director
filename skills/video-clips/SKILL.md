@@ -10,7 +10,13 @@ The value is in choosing. A few clips that stand alone beat twenty fragments.
 
 ## Find the moments
 
-Get a transcript with times, then read all of it before choosing. A good clip:
+`SKILL_FOLDER` below means the folder that holds this file. Get a transcript with times, then read all of it before choosing:
+
+```bash
+python SKILL_FOLDER/scripts/transcribe.py podcast.mp4
+```
+
+An hour can take a while on a normal computer, so test one minute first and say how long the rest may take. A good clip:
 
 - **Starts by itself.** No "as I was saying", and no missing "he" or "it".
 - **Has one idea and a payoff.**
@@ -27,6 +33,8 @@ Listen for laughter, a change of tone and a pause before an answer. Those rarely
 Suggest three to six, ranked, and say which one you'd post first. Let the person choose before rendering.
 
 ## Cut them
+
+`python SKILL_FOLDER/scripts/rough_cut.py clip-1.csv --size 1080x1920 --fill --out clip-1.mp4` joins the parts and crops them to vertical. The list has `file,start,end,x`, where `x` is the speaker's position from 0 to 1. Use a different `x` for each part when the speaker changes.
 
 1. Start on the strongest sentence, even if it came later. Reordering is fine when the meaning stays the same.
 2. Remove the setup, repeats and dead air.

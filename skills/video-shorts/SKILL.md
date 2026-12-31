@@ -63,7 +63,9 @@ Write it as a small table with `video-plan`. A 30-second video usually needs 6 t
 
 ## 5. Build
 
-Choose the engine as usual (`video-director` has the map). Two working examples to learn from are `vertical-builder.tsx` and `vertical-captions.tsx`, in `references/code/`. Then use `video-captions` and `video-sound`.
+**Looks made of footage, cuts and captions** need no animation program. `video-edit` joins and crops the shots, and `video-captions` writes the words on them. Quiet portrait, Caught moment, Talk clip, Montage and Spoken montage can be made this way.
+
+**Looks with animated graphics,** such as Builder and Interface story, need an engine. `video-director` has the map. Two working examples to learn from are `vertical-builder.tsx` and `vertical-captions.tsx`, in `references/code/`. Then use `video-captions` and `video-sound`.
 
 ## When to call a specialist
 

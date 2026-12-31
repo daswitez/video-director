@@ -28,15 +28,17 @@ Ask what they want to make, unless they said it already. Then show a short list 
 
 | Goal | Install |
 | --- | --- |
-| **Shorts or YouTube** | Node.js, FFmpeg, one engine, its official skill, transcription |
+| **The quickest start:** cutting, vertical video, captions, color and music | FFmpeg, Python and transcription. Nothing else |
+| **Animated graphics, for shorts or YouTube** | Node.js, FFmpeg, one engine, its official skill, transcription |
 | **3D as well** | Add `@remotion/three`. Add Blender only for realistic scenes |
-| **Only cutting and captions** | FFmpeg and transcription |
-| **Finishing in Premiere, Resolve or CapCut** | The first row, and keep their editor for the final cut |
+| **Finishing in Premiere, Resolve or CapCut** | The quickest start, plus an engine if they want animated graphics. Their editor does the final cut |
 | **The full workflow** | A starter project with word timing, frame review, cutouts and the specialist skills. Follow `references/full-workflow.md` |
 
-Suggest the full workflow to people who will make videos often and want graphics that follow the voice. For one video, the first row is enough. Twenty overlapping skills make worse decisions than three good ones, so add them as jobs need them.
+If they aren't sure, suggest the quickest start. They can have a finished video today, and add an engine when they want animated graphics.
 
-For the engine, suggest Remotion for most people. Suggest HyperFrames if they know HTML and not React, or if Remotion's license doesn't fit their company.
+Suggest the full workflow to people who will make videos often and want graphics that follow the voice. For one video, it's too much. Twenty overlapping skills make worse decisions than three good ones, so add them as jobs need them.
+
+When an engine is needed, suggest Remotion for most people. Suggest HyperFrames if they know HTML and not React, or if Remotion's license doesn't fit their company.
 
 ## 3. Install one at a time
 
@@ -45,6 +47,7 @@ For each item: say what it is, install it, check it, record it, then continue. N
 | # | Item | Windows | Mac | Check |
 | --- | --- | --- | --- | --- |
 | 1 | Node.js | `winget install -e --id OpenJS.NodeJS.LTS` | `brew install node` | `node --version`, 22.20 or newer |
+| 1 | Python | `winget install -e --id Python.Python.3.13` | `brew install python` | `python --version`, 3.10 or newer |
 | 2 | FFmpeg | `winget install -e --id Gyan.FFmpeg` | `brew install ffmpeg` | `ffmpeg -version` |
 | 3 | Engine: Remotion | `npx create-video@latest --skills` | same | `npx remotion versions` in the project |
 | 3 | Or the starter project | Copy `SKILL_FOLDER/assets/starter` to a new folder, then `npm install` | same | `npm run check` |
@@ -56,7 +59,7 @@ For each item: say what it is, install it, check it, record it, then continue. N
 
 On Linux, use the system's package manager, and Node's official instructions if its version is too old. On a Mac without Homebrew, use the installers linked in `references/tools.md`.
 
-**Transcription.** The starter project has it ready, as `npm run words`. In another Remotion project, add `@remotion/install-whisper-cpp` through `npx remotion add` and follow [its page](https://www.remotion.dev/docs/install-whisper-cpp/). With Python, make a virtual environment and run `pip install faster-whisper`. The model downloads on first use, so say its size first.
+**Transcription.** The starter project has it ready, as `npm run words`. In another Remotion project, add `@remotion/install-whisper-cpp` through `npx remotion add` and follow [its page](https://www.remotion.dev/docs/install-whisper-cpp/). For everything else, use Python: make a virtual environment, run `pip install faster-whisper`, then try it with `python SKILL_FOLDER/scripts/transcribe.py CLIP --model base`. Write the path of that environment's Python in `video-setup.md`, because the other skills need it for transcription. The model downloads on first use, so say its size first.
 
 **Specialist skills** come last. If someone wants the whole collection, `references/full-workflow.md` has it, with a command for each source. Otherwise, one at a time:
 
@@ -88,7 +91,7 @@ Another session, or another assistant, can then continue from the same place.
 
 ## 6. Prove it works
 
-Render a three-second test video and open it. Setup is finished when the person has seen a video made on their own computer. Then suggest one next step, usually `/video-brand` or `/video-shorts`.
+With an engine, render a three-second test video and open it. With the quickest start, put captions on ten seconds of their own footage, using `video-captions`. Setup is finished when the person has seen a video made on their own computer. Then suggest one next step, usually `/video-brand` or `/video-shorts`.
 
 ## Common problems
 

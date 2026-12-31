@@ -1,7 +1,7 @@
 {
   "name": "video-director",
   "displayName": "Video Director",
-  "version": "3.7.0",
+  "version": "3.8.0",
   "description": "A complete video editing guide for creators: setup, scripting, planning, short-form, YouTube, captions, motion graphics, 3D, color, sound, covers, review and export. It coordinates the tools you already have and links to the ones you need.",
   "author": { "name": "Daniel Mercado Subirana" },
   "license": "MIT",

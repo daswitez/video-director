@@ -1,6 +1,6 @@
 ---
 name: video-diagnosis
-description: Finds out what someone's video really needs, then recommends the best skill for it, from this set or from other authors, with links. Use when someone doesn't know where to start or which skill or tool to pick, describes a vague problem such as "my videos look amateur" or "nobody watches", asks what's wrong with their video, or wants a recommendation before installing anything.
+description: Finds out why a video isn't working, then recommends the best skill for it, from this set or from other authors, with links. Use when someone describes a vague problem such as "my videos look amateur", "nobody watches" or "something feels wrong", asks what's wrong with their video, or asks which skill or tool fits before installing anything. To simply make or edit a video, use video-director.
 license: MIT
 ---
 
