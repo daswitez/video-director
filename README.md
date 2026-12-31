@@ -77,7 +77,7 @@ It can also download the complete collection of specialist skills behind this se
 
 ## The reference library
 
-`library/references/` has notes on ten creators, sixteen looks for short video, nine styles, fifteen cinematic films by topic, color, openings, graphics, motion timing, sound, 3D, twelve cover patterns, a finished edit plan and six code examples. They're links and written notes, with no copied footage. The notes say what we saw and what's only our opinion.
+`library/references/` has notes on thirteen creators, a guide to challenge videos, sixteen looks for short video, eleven styles, fifteen cinematic films by topic, color, openings, graphics, motion timing, sound, 3D, twelve cover patterns, a finished edit plan and six code examples. They're links and written notes, with no copied footage. The notes say what we saw and what's only our opinion.
 
 ## Good to know
 

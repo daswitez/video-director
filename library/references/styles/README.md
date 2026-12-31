@@ -13,6 +13,8 @@ Times are in seconds. The numbers are our suggestions from practice, so adjust t
 | [Editorial](#editorial) | Designed, precise | Brands, founders | Design |
 | [Fast vertical](#fast-vertical) | Immediate, energetic | Reels, Shorts, TikTok | Low |
 | [Documentary](#documentary) | Real, intimate | Behind the scenes | Hours of footage |
+| [Challenge](#challenge) | Playful, tense | Tests, trips, experiments | Time and planning |
+| [Film diary](#film-diary) | Ambitious, personal | Founders, a day or week in a life | Someone to film |
 | [Product film](#product-film) | Polished, desirable | Launches, apps | 3D or screen design |
 | [Diagram explainer](#diagram-explainer) | Curious, clear | Science, software | Animation |
 
@@ -69,6 +71,22 @@ Times are in seconds. The numbers are our suggestions from practice, so adjust t
 - **Text:** place, date, name
 - **Sound:** real sound first, long pauses allowed
 - **Goes wrong when:** it's trimmed until it feels scripted
+
+## Challenge
+- **Picture:** daylight, wide lenses, one clear place or outfit per part
+- **Movement:** quick and plain, 0.15 to 0.3
+- **Text:** the rule once and large, then one small counter that stays
+- **Sound:** real sound first, music that stops when something goes wrong
+- **Goes wrong when:** nothing can be lost, or the rules need explaining twice
+- **See:** `references/creators/challenges.md`
+
+## Film diary
+- **Picture:** warm lamps against blue evenings, walking shots, faces close
+- **Movement:** almost none in the text, energy from handheld shots
+- **Text:** tiny subtitles, one lowercase word for each day
+- **Sound:** the city, real conversations, a song with a mood
+- **Goes wrong when:** it's only nice places, with no problem to solve
+- **See:** `references/creators/remy-gaskell.md`
 
 ## Product film
 - **Picture:** one object, controlled light, close details

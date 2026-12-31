@@ -14,6 +14,7 @@ Each one makes a promise in a different way. The sample lines are invented to sh
 | **The trailer** | The strongest lines from later, in an order that raises questions | Faces, words in the empty space, a few images | Podcasts, interviews |
 | **The challenge** | Start, goal, time limit and rules | The object at stake, held up | Experiments, tests |
 | **The closed object** | Something is opened, without explanation | Hands, an envelope, a box | Investigations, reviews |
+| **The secret** | Show the viewer something the people on screen don't know | A label and an arrow | Games, surprises |
 | **The clear deal** | "In ten minutes you'll be able to..." | The list, quickly | Tutorials, courses |
 
 ## Seen in real videos
@@ -23,6 +24,9 @@ Each one makes a promise in a different way. The sample lines are invented to sh
 - **Clear deal:** [Iman Gadzhi](https://www.youtube.com/watch?v=LqCPwQ1IcA4&t=0s) puts the exchange in the title.
 - **Trailer:** [The Diary Of A CEO](https://www.youtube.com/watch?v=3kuNW8hRc2U&t=0s) spends about 95 seconds on it, and names the guest at about 34.
 - **Challenge:** [Codie Sanchez](https://www.youtube.com/watch?v=yO5O_ngyA_8&t=0s) holds a $100 bill and explains the whole deal in six seconds.
+- **Challenge, with levels:** [Ryan Trahan](https://www.youtube.com/watch?v=VmqwfEw4UoU&t=0s) shows the levels, the rule and the map in under 30 seconds.
+- **Shared secret:** [Airrack](https://www.youtube.com/watch?v=_LHh3BS9Xx4&t=0s) lets us see who's hiding before the other person knows.
+- **Sentence over three shots:** [Remy Gaskell](https://www.youtube.com/watch?v=PTN0VMcuRV4&t=0s) says who, what and where in seven seconds, then shows the month.
 - **Closed object:** [Johnny Harris](https://www.youtube.com/watch?v=axRhjqd-rus&t=0s) opens envelopes before saying what the video is about.
 - **Calm place first:** [Ali Abdaal](https://www.youtube.com/watch?v=PiwBdhcpsxQ&t=0s) starts with quiet location shots before talking.
 

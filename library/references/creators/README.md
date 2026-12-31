@@ -12,9 +12,15 @@
 | `steven-bartlett.md` | A trailer before a calm interview | Podcasts and interviews |
 | `codie-sanchez.md` | Objects, challenges and two voices | Business lessons, experiments |
 | `johnny-harris.md` | Maps, paper and evidence | Explainers, research, documentary |
+| `remy-gaskell.md` | A business diary that looks like a film | Day-in-the-life, founders, vlogs |
+| `ryan-trahan.md` | One simple rule, a counter and a map | Challenges, travel, series |
+| `airrack.md` | A secret, a score and an opponent | Games, pranks, high tension |
+| `challenges.md` | The whole family compared, with Michelle Khare, Yes Theory and Beau Miles | Planning any video where someone tries something |
 
 **How these were made.** We watched YouTube videos and Instagram Reels on December 30, 2026, in windows of about a minute at the opening and later on, looking at a frame every few seconds. Not every video was watched in full, and these creators change style over time. Cut counts are given only for Iman Gadzhi, where the sampling was dense enough, and they're approximate.
 
 "What happens" is what we saw. "What to take from it" is opinion.
 
 View counts are from that same day. For short videos, we looked at 36 frames from each one: every half second for the first six seconds, then evenly to the end. Those notes are more complete than the ones on long videos, but they still miss sound.
+
+Remy Gaskell, Ryan Trahan, Airrack and the challenge page were added on December 31, 2026. We looked at 24 frames of the first minute, and for the first three creators 24 more across one whole video. Their cuts were counted by a script over about 14 seconds, so they're estimates, and fast camera movement can inflate them.

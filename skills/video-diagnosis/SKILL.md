@@ -45,6 +45,7 @@ Check in this order, because a problem higher up can't be fixed lower down: **id
 | "Nobody clicks" | Title and cover | Look at the cover at phone size | `video-cover` |
 | "Few views" | Could be the idea, the opening or the cover | Results from several videos | `video-learn` |
 | "I want it like this creator" | A decision they like, not an effect | Ask which moment they like | `video-study` |
+| "I want to do a challenge" or "a vlog that isn't boring" | No rule, no way to lose | Can they say the goal and the limit in one sentence? | `video-youtube` |
 | "I need motion graphics" | An idea that's hard to picture, or a wish for energy | What would the viewer not understand without it? | `video-plan`, then `video-graphics` |
 | "I want 3D" | Same question | Does turning the object explain something? | `video-3d` |
 | "I have hours of footage" | Choosing, not effects | Is there a transcript? | `video-clips`, or `video-youtube` |

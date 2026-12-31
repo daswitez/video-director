@@ -1,6 +1,6 @@
 ---
 name: video-youtube
-description: Plans and edits long-form video, mainly YouTube, covering openings, pacing, chapters, retention and creator strategies such as Iman Gadzhi's, Ali Abdaal's, Dan Martell's, Steven Bartlett's and Johnny Harris's. Use for a YouTube video, podcast, course lesson, video essay or any video over about three minutes, or when a long video feels slow.
+description: Plans and edits long-form video, mainly YouTube, covering openings, pacing, chapters, retention and creator strategies such as Iman Gadzhi's, Ali Abdaal's, Dan Martell's, Steven Bartlett's, Johnny Harris's, Ryan Trahan's, Airrack's and Remy Gaskell's. Use for a YouTube video, vlog, challenge, podcast, course lesson, video essay or any video over about three minutes, or when a long video feels slow.
 license: MIT
 ---
 
@@ -47,6 +47,8 @@ When attention needs a reset, change the room, the angle, the type of evidence o
 
 People stay more easily when they know the shape of the video. Numbered steps, a list that fills up, or a returning object all work. They're also easy to build.
 
+For a video where someone tries something, `references/creators/challenges.md` has a plan to fill in before filming.
+
 ## 7. One recognizable system
 
 Creators who are easy to recognize repeat a few choices:
@@ -62,6 +64,9 @@ Creators who are easy to recognize repeat a few choices:
 | Steven Bartlett | A designed trailer, then a dark and quiet interview |
 | Codie Sanchez | Real objects, a green board, rules covered with paper |
 | Johnny Harris | Maps, paper and one plain background for every piece of evidence |
+| Ryan Trahan | One rule, a map, and a small counter in the corner |
+| Airrack | A score, handmade labels with arrows, numbered rounds |
+| Remy Gaskell | Orange lamps and navy evenings, tiny yellow subtitles, a sticker for each person |
 
 The lesson is to choose a system and stay with it. Copying one of these makes a video look like someone else's.
 
