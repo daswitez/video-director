@@ -21,6 +21,7 @@ NEEDS = {
     "video-3d": ["references/skill-map.md", "references/3d", CODE + "product-turn.tsx"],
     "video-captions": ["references/skill-map.md", CODE + "vertical-captions.tsx"],
     "video-clips": ["references/skill-map.md", "references/short-form", "references/creators/steven-bartlett.md", CODE + "vertical-builder.tsx"],
+    "video-color": ["references/color", "scripts/color_check.py", "scripts/color_look.py"],
     "video-cover": ["references/skill-map.md", "references/covers", CODE + "cover.tsx", "scripts/cover_check.py"],
     "video-diagnosis": ["references/skill-map.md", "references/tools.md", "scripts/check_setup.py"],
     "video-director": ["references/skill-map.md", "references/tools.md"],
@@ -32,8 +33,8 @@ NEEDS = {
     "video-setup": ["references/tools.md", "references/full-workflow.md", "scripts/check_setup.py"],
     "video-shorts": ["references/skill-map.md", "references/short-form", CODE + "vertical-builder.tsx", CODE + "vertical-captions.tsx", "scripts/safe_zone.py"],
     "video-sound": ["references/skill-map.md", "references/sound"],
-    "video-study": ["references/skill-map.md", "references/creators", "scripts/pacing.py"],
-    "video-youtube": ["references/skill-map.md", "references/styles", "references/openings", "references/creators"],
+    "video-study": ["references/skill-map.md", "references/cinematic", "references/creators", "scripts/pacing.py"],
+    "video-youtube": ["references/skill-map.md", "references/cinematic", "references/styles", "references/openings", "references/creators"],
 }
 
 

@@ -7,6 +7,8 @@ Examples to study and point at when words aren't enough. "Like the opening in nu
 | `creators/` | How specific creators edit, with timestamps | Someone names a creator, or wants to see a direction in use |
 | `short-form/` | Sixteen looks for vertical video, with links | Planning a Reel, TikTok or Short |
 | `styles/` | Directions, with settings to start from | Choosing how the video should feel |
+| `cinematic/` | Fifteen films by topic, with measured color and pace, and ideas from creative creators | It should feel like a film, or the topic is new to you |
+| `color/` | Correction, scopes, skin, matching, ten looks, and where to learn | Footage looks wrong, or needs a feeling |
 | `openings/` | Ways to start a video | Planning the first 30 seconds |
 | `graphics/` | On-screen visuals and the idea each one suits | Deciding what to show |
 | `motion/` | Timing in numbers, rhythm, and how effects are built | Animating anything |

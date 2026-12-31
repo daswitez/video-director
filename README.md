@@ -1,6 +1,6 @@
 # Video Director
 
-A complete guide to editing video with an AI assistant, from an empty computer to a finished file. It's a set of 18 skills that work together. Use one, or start at the beginning.
+A complete guide to editing video with an AI assistant, from an empty computer to a finished file. It's a set of 19 skills that work together. Use one, or start at the beginning.
 
 It coordinates the tools you have and shows you where to get the ones you don't. Each skill also knows when someone else's skill would do the job better, and offers it. **Nothing from other people is included.** Every tool and skill is linked to its official source, with its license.
 
@@ -17,7 +17,7 @@ The installer asks which skills you want and which assistants you use. It works 
 | You want | Add to the command |
 | --- | --- |
 | To have it in every project | `-g` |
-| All 18 skills | `--skill '*'` |
+| All 19 skills | `--skill '*'` |
 | Only one | `--skill video-shorts` |
 | To choose the assistant | `-a claude-code -a codex` |
 | To look before installing | `--list` |
@@ -43,6 +43,7 @@ Then open your assistant and type `/video-setup`, or `/video-diagnosis` if you a
 | `/video-captions` | Make captions accurate and readable |
 | `/video-graphics` | Design motion graphics |
 | `/video-3d` | Create 3D shots |
+| `/video-color` | Correct color, match shots and choose a look |
 | `/video-sound` | Fix the voice and choose music |
 | `/video-cover` | Make YouTube thumbnails and Reel covers |
 | `/video-review` | Find what's wrong before posting |
@@ -62,6 +63,7 @@ You don't need to remember them. Describe what you want, and the assistant can c
 
 - "Here's a talking-head clip. Make it a Reel in the Builder look, with my brand."
 - "Give me three different openings for this script and say which one you'd post."
+- "This looks gray and my two cameras don't match. Fix it, then make it feel like a rainy forest."
 - "Find the five best clips in this podcast."
 - "Give me three thumbnail ideas for this video and check them at phone size."
 - "My videos look amateur and I don't know why."
@@ -75,7 +77,7 @@ It can also download the complete collection of specialist skills behind this se
 
 ## The reference library
 
-`library/references/` has notes on ten creators, sixteen looks for short video, nine styles, openings, graphics, motion timing, sound, 3D, twelve cover patterns, a finished edit plan and six code examples. They're links and written notes, with no copied footage. The notes say what we saw and what's only our opinion.
+`library/references/` has notes on ten creators, sixteen looks for short video, nine styles, fifteen cinematic films by topic, color, openings, graphics, motion timing, sound, 3D, twelve cover patterns, a finished edit plan and six code examples. They're links and written notes, with no copied footage. The notes say what we saw and what's only our opinion.
 
 ## Good to know
 

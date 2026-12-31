@@ -70,6 +70,8 @@ In a Remotion project: `npx remotion add @remotion/three`
 | **PySceneDetect** | Finding cuts accurately in existing video | [Breakthrough/PySceneDetect](https://github.com/Breakthrough/PySceneDetect) | BSD-3-Clause |
 | **librosa** | Finding beats in music | [librosa/librosa](https://github.com/librosa/librosa) | ISC |
 | **Lottie** | Playing After Effects animations | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | MIT |
+| **DaVinci Resolve** | Editing and the most complete free color tools | [blackmagicdesign.com](https://www.blackmagicdesign.com/products/davinciresolve) | Free version, or paid Studio |
+| **davinci-resolve-mcp** | Lets the assistant control Resolve. We haven't tested it | [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | MIT |
 | **GSAP** | Animation in HyperFrames | [gsap.com](https://gsap.com) | [Free standard license](https://gsap.com/standard-license), not open source |
 | **OpenCV** | Reading and changing frames with Python | [opencv/opencv-python](https://github.com/opencv/opencv-python) | MIT, and Apache-2.0 for OpenCV |
 | **Manim** | Math and technical animation | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | MIT |
@@ -103,6 +105,7 @@ Read a skill before installing it. The command also has `--no-telemetry` for peo
 | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | Three.js in depth: light, materials, models | MIT |
 | [gl-transitions/gl-transitions](https://github.com/gl-transitions/gl-transitions) | Shader transitions | MIT |
 | [ashad001/remotion-transitions](https://github.com/ashad001/remotion-transitions) | Custom Remotion transitions | MIT |
+| [isaacrowntree/color-grade-ai](https://github.com/isaacrowntree/color-grade-ai) | Correction LUTs fitted by measurement. We haven't tested it. Needs Ruby and Python | MIT |
 | [browser-use/video-use](https://github.com/browser-use/video-use) | Cutting footage by conversation | MIT |
 | [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) | FFmpeg, Blender, screen recording | MIT |
 | [louisedesadeleer/clipify](https://github.com/louisedesadeleer/clipify) | Long video to vertical clips that follow the speaker | MIT |

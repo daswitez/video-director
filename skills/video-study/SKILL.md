@@ -14,7 +14,7 @@ Turn "I like this" into decisions someone can use. The goal is to understand the
 
 - **A file on their computer:** run `python SKILL_FOLDER/scripts/pacing.py VIDEO --length 60`, then look at the sheet it makes. For a Short, use `--length 0` to cover all of it.
 - **A link:** watch it in a browser if you have one. Otherwise ask for a screen recording of the part they like. Don't download from a platform whose terms forbid it.
-- **A creator's name:** read `references/creators/` first.
+- **A creator's name:** read `references/creators/` first. For cinematic work by topic, read `references/cinematic/README.md`.
 
 If you can't see the video, say so. Don't describe a creator's style from memory as if you'd watched it.
 
@@ -23,7 +23,7 @@ If you can't see the video, say so. Don't describe a creator's style from memory
 1. **The first three seconds.** What's seen, said and written, frame by frame.
 2. **The layout.** Where the person is, where graphics go, what stays fixed.
 3. **What changes, and why.** Each change of picture and the word it lands on.
-4. **The system.** Repeated colors, type, movement and light.
+4. **The system.** Repeated colors, type, movement and light. For color, note how dark the middle is, what color the shadows have, and which color is missing. The `video-color` skill can measure a file.
 5. **Rest.** Where nothing happens.
 6. **What does the real work.** Often it's the script, the light or the person, and not an effect. Say so.
 

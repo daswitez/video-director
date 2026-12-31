@@ -103,6 +103,8 @@ Give one recommendation with the reason, instead of a list of options.
 | Karaoke or highlighted captions | `caption-animation` | iart-ai/tiktok-video-skills |
 | Cutting to music, J-cuts, speed ramps | `beat-sync-editing` | iart-ai/motion-design-skills |
 | Sound effects and mixing | `sound-design` | whaleyxbt/claude-motion |
+| Correcting and grading color | Our `video-color` first. `color-grade` to fit a correction by measurement | isaacrowntree/color-grade-ai |
+| Working inside DaVinci Resolve | `davinci-resolve-mcp`, a connection and not a skill | samuelgursky/davinci-resolve-mcp |
 | Converting, resizing, extracting audio | `ffmpeg` | digitalsamba/agent-video-toolkit |
 
 ### Product films, covers and critique

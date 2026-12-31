@@ -28,6 +28,7 @@ Look at the project first: footage, transcript, `edit-plan.md`, a brand folder, 
 | Subtitles or captions | `/video-captions` |
 | Animated visuals or type | `/video-graphics` |
 | A 3D shot | `/video-3d` |
+| Flat, dull or mismatched color, log footage, or a cinematic look | `/video-color` |
 | Music, effects or a voice that's hard to hear | `/video-sound` |
 | A YouTube thumbnail or Reel cover | `/video-cover` |
 | A render to check | `/video-review` |
@@ -39,7 +40,7 @@ Look at the project first: footage, transcript, `edit-plan.md`, a brand folder, 
 1. **Brief.** Purpose, viewer, platform, length, material. Work out what you can from the files, and ask only what would change the edit, in one message.
 2. **Plan.** Use `video-plan`, with `video-shorts` or `video-youtube` for the format.
 3. **Show it early.** Stills of the key moments, or one finished scene. Get a reaction before building the rest.
-4. **Build.** Choose an engine and specialists with `references/skill-map.md`.
+4. **Build.** Correct the color of the chosen shots with `video-color` before putting graphics over them. Choose an engine and specialists with `references/skill-map.md`.
 5. **Review, then export.**
 
 A small fix skips most of this. Make the change, check it, and stop.

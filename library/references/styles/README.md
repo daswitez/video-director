@@ -22,6 +22,7 @@ Times are in seconds. The numbers are our suggestions from practice, so adjust t
 - **Text:** small, few words
 - **Sound:** music that builds, real sound from the place, silence before the important line
 - **Goes wrong when:** pretty shots replace a point
+- **More:** the `video-youtube` skill has fifteen films by topic in `references/cinematic/README.md`
 - **See:** `references/creators/iman-gadzhi.md`
 
 ## Clear teacher

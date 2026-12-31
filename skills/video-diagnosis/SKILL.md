@@ -37,7 +37,9 @@ Check in this order, because a problem higher up can't be fixed lower down: **id
 | What they say | Often the cause | How to check | Our skill |
 | --- | --- | --- | --- |
 | "I don't know where to start" | No clear first step | What exists already? | `video-setup` with no tools, `video-script` with only an idea |
-| "It looks amateur" | Sound, light or too many styles | Listen without the picture, then look without sound | `video-sound`, `video-brand` |
+| "It looks amateur" | Sound, light or too many styles | Listen without the picture, then look without sound | `video-sound`, `video-color`, `video-brand` |
+| "I want it to look cinematic" | Light and choices first, color second | Is there one clear light and one main thing in the frame? | `video-youtube` for its cinematic references, then `video-color` |
+| "The color is wrong" or "my shots don't match" | White balance, log or mixed cameras | Compare two neighboring shots as stills | `video-color` |
 | "It's boring" or "it's slow" | Repeated ideas, a late start | Does it improve from the second sentence? | `video-script`, then `video-review` |
 | "People leave in the first seconds" | The opening doesn't match the promise | Compare the title with the first five seconds | `video-script`, `video-shorts` |
 | "Nobody clicks" | Title and cover | Look at the cover at phone size | `video-cover` |
